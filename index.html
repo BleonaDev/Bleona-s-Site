@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bleona Hitaj | WooCommerce & E-commerce Specialist</title>
-<meta name="description" content="Freelance WooCommerce specialist helping online store owners increase conversions, build loyalty systems and rank higher on Google.">
+<title>Bleona Hitaj | E-commerce Growth Partner</title>
+<meta name="description" content="I help online store owners get more orders, more returning customers and more visitors from Google, while I take care of the store.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233b0a1c'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='white' font-family='Georgia' font-weight='700'%3EBH%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bleona Hitaj | WooCommerce & E-commerce Specialist">
-<meta property="og:description" content="I help WooCommerce store owners increase conversions, build loyalty systems and rank higher on Google.">
-<!-- After deploying, replace with your full domain, e.g. https://yourdomain.com/og-image.jpg (1200x630) -->
-<meta property="og:image" content="https://YOUR-DOMAIN/og-image.jpg">
+<meta property="og:title" content="Bleona Hitaj | E-commerce Growth Partner">
+<meta property="og:description" content="More orders, more returning customers, more visitors from Google. I grow online stores.">
+<!-- Upload an og-image.jpg (1200x630) to the site root so link previews show an image -->
+<meta property="og:image" content="https://bleonadigital.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="sq" href="al.html">
@@ -73,23 +73,32 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 .pola:hover{transform:rotate(0) scale(1.04)!important;box-shadow:0 34px 60px -24px rgba(59,10,28,.55)!important}
 .tape{position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:rgba(248,191,206,.85);transform:rotate(-3deg);border-radius:3px;box-shadow:0 2px 6px rgba(59,10,28,.12)}
 @media (max-width:767px){.arch,.ring{aspect-ratio:1/1}.arch img{object-position:center 12%}}
+/* scroll reveal: uses `translate` so it never fights existing rotate/translate classes */
+.js .rv{opacity:0;translate:0 34px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv-l{translate:-60px 0}.js .rv-r{translate:60px 0}
+.js .rv.in{opacity:1;translate:none}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--coral);z-index:10000;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;translate:none;transition:none}.prog{display:none}}
 .lang{display:inline-flex;border:2px solid var(--forest);border-radius:999px;overflow:hidden;font-size:.75rem;font-weight:700;background:#fff}.lang a{padding:.35rem .75rem;color:var(--forest)}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 <noscript><style>.line{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<div class="prog" aria-hidden="true"></div>
 
 <header id="hdr" class="sticky top-0 z-50 backdrop-blur-md" style="background:rgba(255,255,255,.88)">
   <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
     <a href="#top" class="leading-tight">
       <span class="serif block text-xl" style="color:var(--leaf)">Bleona Hitaj</span>
-      <span class="block text-xs opacity-70">E-commerce & WooCommerce Specialist</span>
+      <span class="block text-xs opacity-70">E-commerce Growth Partner</span>
     </a>
-    <nav class="hidden md:flex gap-9 text-sm font-medium">
+    <nav class="hidden lg:flex gap-8 text-sm font-medium">
       <a href="#about" class="hover:text-[var(--coral)]">About</a>
       <a href="#case-study" class="hover:text-[var(--coral)]">Case Study</a>
+      <a href="#design" class="hover:text-[var(--coral)]">Design</a>
+      <a href="#how" class="hover:text-[var(--coral)]">How It Works</a>
       <a href="#services" class="hover:text-[var(--coral)]">Services</a>
-      <a href="https://www.instagram.com/bleonadigitalstudio/" target="_blank" rel="noopener" class="hover:text-[var(--coral)]">Instagram</a>
     </nav>
     <div class="flex items-center gap-3"><div class="lang"><a href="al.html" hreflang="sq"  aria-label="Shqip">AL</a><a href="index.html" hreflang="en" style="background:var(--forest);color:#fff" aria-label="English">EN</a></div><a href="https://wa.me/355685491587" target="_blank" rel="noopener" class="btn text-white text-sm !py-2.5 !px-5" style="background:var(--green)">WhatsApp Me</a></div>
   </div>
@@ -100,8 +109,8 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
   <div class="absolute right-5" style="top:5.5rem"><div class="lang"><a href="al.html" hreflang="sq"  aria-label="Shqip">AL</a><a href="index.html" hreflang="en" style="background:var(--forest);color:#fff" aria-label="English">EN</a></div></div>
   <div class="relative">
     <p class="wm">Bleona<br>Hitaj</p>
-    <p class="mt-8 text-lg md:text-xl font-medium">WooCommerce & E-commerce Specialist</p>
-    <p class="mt-3 max-w-md mx-auto opacity-75">I help online stores sell more, rank higher on Google and run without technical headaches.</p>
+    <p class="mt-8 text-lg md:text-xl font-medium">E-commerce Growth Partner</p>
+    <p class="mt-3 max-w-md mx-auto opacity-75">I make online stores look modern and sell more: more orders, more returning customers, more visitors from Google.</p>
   </div>
 </section>
 <section id="hero" class="hero">
@@ -109,14 +118,14 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     <div>
       <h1 class="serif h-xl">
         <span class="line"><span class="blk" style="background:#fff;color:var(--coral);border:2.5px solid var(--coral);box-shadow:5px 5px 0 var(--peach)">I grow sales.</span></span>
-        <span class="line mt-3"><span class="wavy">I optimize stores.</span></span>
-        <span class="line mt-3"><span class="blk" style="background:var(--forest);color:#fff;transform:rotate(1.2deg)">I bring customers.</span></span>
+        <span class="line mt-3"><span class="wavy">I bring customers.</span></span>
+        <span class="line mt-3"><span class="blk" style="background:var(--forest);color:#fff;transform:rotate(1.2deg)">I keep them coming back.</span></span>
       </h1>
-      <p class="mt-9 text-lg max-w-md leading-relaxed opacity-85">I help WooCommerce and online store owners increase conversions, build customer loyalty systems, and rank higher on Google, without technical headaches.</p>
+      <p class="mt-9 text-lg max-w-md leading-relaxed opacity-85">You focus on your business. I make your online store look modern and sell more: more people finding you on Google, more visitors finishing their order, and more customers buying again.</p>
       <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
-        <a class="btn text-white" style="background:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20store%20audit.%20My%20store%20link%20is%3A%20">Book a Free Store Audit</a>
+        <a class="btn text-white" style="background:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20sales%20audit.%20My%20store%20link%20is%3A%20">Get a Free Sales Audit</a>
         <a href="#case-study" class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]">See Real Results ↓</a>
-        <p class="hand basis-full text-2xl" style="color:var(--leaf);transform:rotate(-1.5deg)">Send me your store link and get 2 free fixes in 24 hours</p>
+        <p class="hand basis-full text-2xl" style="color:var(--leaf);transform:rotate(-1.5deg)">Send me your store link: I’ll show you 3 things costing you sales, free, in 24 hours</p>
       </div>
     </div>
     <div class="relative max-w-sm md:max-w-none w-full mx-auto">
@@ -125,26 +134,35 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
       <svg class="absolute z-10 top-1/3 -right-6 w-7 h-7" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="var(--forest)"/></svg>
       <div class="arch"><span class="serif">BH</span><img src="portrait.jpg" alt="Portrait of Bleona Hitaj" onerror="this.remove()"></div>
       <div class="absolute -bottom-5 -left-3 bg-white rounded-full px-5 py-2.5 text-sm font-bold flex items-center gap-2.5 shadow-xl" style="transform:rotate(-3deg)">
-        <span class="w-2.5 h-2.5 rounded-full animate-pulse" style="background:var(--green)"></span>Available for E-commerce Projects
+        <span class="w-2.5 h-2.5 rounded-full animate-pulse" style="background:var(--green)"></span>Taking on new stores
       </div>
     </div>
   </div>
 </section>
 
 <div class="mq" aria-hidden="true"><div>
-  <span>WooCommerce</span><span>Email marketing</span><span>Loyalty points</span><span>Technical SEO</span><span>Black Friday campaigns</span><span>WhatsApp ordering</span><span>Bulk uploads</span><span>Bestseller badges</span><span>Checkout fixes</span><span>Store care</span>
+  <span>More orders</span><span>Modern store design</span><span>Customers who come back</span><span>Visitors from Google</span><span>Emails that sell</span><span>Black Friday ready</span><span>Easy WhatsApp orders</span><span>A simpler checkout</span><span>Trust that converts</span><span>Product pages that stand out</span><span>New products, always online</span><span>A store that just works</span>
 </div></div>
 
+<section aria-label="Results" class="max-w-6xl mx-auto px-5 pt-16">
+  <p class="rv text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">Real results from a real store</p>
+  <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-10 pb-12" style="border-bottom:1.5px solid var(--peach)">
+    <div class="rv" style="--d:.1s"><p class="serif leading-none" style="color:var(--coral);font-size:clamp(3.2rem,6vw,4.8rem)"><span data-count="126" data-pre="+" data-suf="%">+126%</span></p><p class="mt-2 opacity-80">more sales in November than the year before</p></div>
+    <div class="rv" style="--d:.25s"><p class="serif leading-none" style="font-size:clamp(3.2rem,6vw,4.8rem)"><span data-count="9" data-suf="×">9×</span></p><p class="mt-2 opacity-80">more sales on the first day of Black Friday</p></div>
+    <div class="rv" style="--d:.4s"><p class="serif leading-none" style="color:var(--coral);font-size:clamp(3.2rem,6vw,4.8rem)"><span data-count="101">101</span></p><p class="mt-2 opacity-80">new email subscribers in just 3 days</p></div>
+  </div>
+</section>
+
 <section id="case-study" class="max-w-6xl mx-auto px-5 py-16">
-  <h2 class="serif h-lg max-w-3xl">Featured Work: <span class="blk text-white" style="background:var(--coral)">Babylicious</span></h2>
-  <p class="mt-4 text-lg max-w-2xl opacity-80">How I transformed a WooCommerce baby & kids store into a high-converting sales store.</p>
+  <h2 class="rv serif h-lg max-w-3xl">How I grow <span class="blk text-white" style="background:var(--coral)">your sales</span></h2>
+  <p class="rv mt-4 text-lg max-w-2xl opacity-80" style="--d:.15s">Here’s exactly what I did for Babylicious, an Albanian baby & kids store I’ve been growing since April 2026, and what each change does for sales.</p>
 
   <div class="mt-10 grid gap-5 md:grid-cols-2">
-    <article class="md:col-span-2 rounded-[28px] overflow-hidden grid md:grid-cols-2 items-center" style="background:var(--forest);color:var(--peach-l)">
+    <article class="rv md:col-span-2 rounded-[28px] overflow-hidden grid md:grid-cols-2 items-center" style="background:var(--forest);color:var(--peach-l)">
       <div class="p-8 md:p-10">
-        <span class="pm text-white" style="background:var(--coral)">New · Email Marketing</span>
-        <h3 class="serif text-3xl md:text-4xl text-white mt-4 leading-tight">Email marketing campaigns</h3>
-        <p class="mt-3 opacity-85">Signup popups that grow your email list and branded emails that sell. Results from the Black Friday campaign:</p>
+        <span class="pm text-white" style="background:var(--coral)">Email marketing</span>
+        <h3 class="serif text-3xl md:text-4xl text-white mt-4 leading-tight">Emails that turn visitors into buyers</h3>
+        <p class="mt-3 opacity-85">A signup popup collects your visitors’ emails, then branded campaigns bring them back to buy. Here’s what the Black Friday campaign did:</p>
         <div class="mt-8 grid grid-cols-3 gap-4">
           <div><p class="serif text-4xl text-white">101</p><p class="text-sm mt-1 opacity-85">new subscribers in 3 days</p></div>
           <div><p class="serif text-4xl" style="color:var(--peach)">9×</p><p class="text-sm mt-1 opacity-85">more sales on day one</p></div>
@@ -158,119 +176,162 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     </article>
 
     <div class="md:col-span-2 flex flex-col md:flex-row items-center gap-10 md:gap-16 py-14" style="border-top:1.5px solid var(--peach)">
-      <figure class="pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(-2.5deg)">
+      <figure class="rv rv-l pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(-2.5deg)">
         <span class="tape" aria-hidden="true"></span>
         <div style="background:#eef3ef;border-radius:4px;overflow:hidden"><img src="images/loyalty-points.jpg" alt="Pikët e Mia loyalty points on Babylicious" loading="lazy" style="display:block;width:100%;height:auto"></div>
       </figure>
-      <div class="max-w-md">
+      <div class="rv max-w-md" style="--d:.2s">
         <p class="serif leading-none" style="color:var(--coral);font-size:clamp(4rem,8vw,6.5rem)">01</p>
-        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Loyalty points systems</h3>
-        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">Customers earn points with every order and redeem them on the next one, so they keep coming back to your store.</p>
+        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Customers who come back</h3>
+        <p class="mt-2 text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">Loyalty points</p>
+        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">Customers earn points with every order and use them on the next one. One order becomes two, then three.</p>
       </div>
     </div>
     <div class="md:col-span-2 flex flex-col md:flex-row-reverse items-center gap-10 md:gap-16 py-14" style="border-top:1.5px solid var(--peach)">
-      <figure class="pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(2deg)">
+      <figure class="rv rv-r pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(2deg)">
         <span class="tape" aria-hidden="true"></span>
         <div class="flex items-center justify-center" style="background:#eef3ef;border-radius:4px;overflow:hidden;height:400px;padding:12px 0"><img src="images/checkout.jpg" alt="New Babylicious checkout on mobile" loading="lazy" style="max-height:100%;max-width:100%;object-fit:contain"></div>
       </figure>
-      <div class="max-w-md">
+      <div class="rv max-w-md" style="--d:.2s">
         <p class="serif leading-none" style="color:var(--coral);font-size:clamp(4rem,8vw,6.5rem)">02</p>
-        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Checkout optimization</h3>
-        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">A simple, mobile-first checkout in your customers’ language, with fewer steps from cart to order.</p>
+        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Fewer abandoned carts</h3>
+        <p class="mt-2 text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">A simpler checkout</p>
+        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">A short, phone-friendly checkout in your customers’ language. Fewer steps means more people actually finish their order.</p>
       </div>
     </div>
     <div class="md:col-span-2 flex flex-col md:flex-row items-center gap-10 md:gap-16 py-14" style="border-top:1.5px solid var(--peach)">
-      <figure class="pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(-2deg)">
+      <figure class="rv rv-l pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(-2deg)">
         <span class="tape" aria-hidden="true"></span>
         <div style="background:#eef3ef;border-radius:4px;overflow:hidden"><img src="images/seo-blog.jpg" alt="SEO blog article on Babylicious" loading="lazy" style="display:block;width:100%;height:auto"></div>
       </figure>
-      <div class="max-w-md">
+      <div class="rv max-w-md" style="--d:.2s">
         <p class="serif leading-none" style="color:var(--coral);font-size:clamp(4rem,8vw,6.5rem)">03</p>
-        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">SEO blog content</h3>
-        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">Articles your customers search for on Google, bringing new visitors to your store every month without ads.</p>
+        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">New visitors from Google, without ads</h3>
+        <p class="mt-2 text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">SEO blog articles</p>
+        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">Articles that answer what your customers are already searching for, and lead them straight to your products. They keep bringing visitors every month, for free.</p>
       </div>
     </div>
     <div class="md:col-span-2 flex flex-col md:flex-row-reverse items-center gap-10 md:gap-16 py-14" style="border-top:1.5px solid var(--peach)">
-      <figure class="pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(2.5deg)">
+      <figure class="rv rv-r pola relative bg-white shrink-0" style="width:min(100%,540px);padding:14px;border-radius:8px;box-shadow:0 24px 44px -22px rgba(59,10,28,.45);transform:rotate(2.5deg)">
         <span class="tape" aria-hidden="true"></span>
         <div style="background:#eef3ef;border-radius:4px;overflow:hidden"><img src="images/footer-whatsapp.jpg" alt="New Babylicious footer with Bestseller badges" loading="lazy" style="display:block;width:100%;height:auto"></div>
       </figure>
-      <div class="max-w-md">
+      <div class="rv max-w-md" style="--d:.2s">
         <p class="serif leading-none" style="color:var(--coral);font-size:clamp(4rem,8vw,6.5rem)">04</p>
-        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Details that build trust</h3>
-        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">A clear footer, a WhatsApp button on every page and Bestseller badges that help visitors trust your store and buy.</p>
+        <h3 class="serif text-4xl md:text-5xl mt-4 leading-tight">Visitors who trust you, and buy</h3>
+        <p class="mt-2 text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">Trust details</p>
+        <p class="mt-4 text-lg md:text-xl opacity-85 leading-relaxed">Bestseller badges, a WhatsApp button on every page and a clear footer. Small details that make a first-time visitor feel safe enough to order.</p>
       </div>
     </div>
   </div>
 
-  <div class="mt-6 flex flex-wrap items-center justify-between gap-3 text-sm opacity-80">
+  <div class="rv mt-6 flex flex-wrap items-center justify-between gap-3 text-sm opacity-80">
     <p>Results from WooCommerce Analytics. Real screenshots are in the full case study.</p>
     <a href="Case_Study_Babylicious_EN.pdf" target="_blank" rel="noopener" class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]">Read the full case study (PDF)</a>
     <a href="https://babylicious.al" target="_blank" rel="noopener" class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]">Visit the live store</a>
   </div>
 </section>
 
+<section id="design" class="px-3 sm:px-5 py-8">
+  <div class="max-w-6xl mx-auto rounded-[40px] px-6 md:px-14 py-16 md:py-20 grid md:grid-cols-[1.1fr_1fr] gap-12 items-center" style="background:var(--peach-l)">
+    <div>
+      <p class="rv hand text-3xl" style="color:var(--leaf);transform:rotate(-2deg)">my secret weapon</p>
+      <h2 class="rv serif h-lg mt-2" style="--d:.1s">People buy with their <span class="blk text-white" style="background:var(--coral)">eyes first.</span></h2>
+      <p class="rv mt-6 text-lg leading-relaxed opacity-85 max-w-lg" style="--d:.2s">I have an eye for the details that make a store feel premium: spacing, photos, colors, the way a product is presented. I spot what looks dated or confusing, and turn it into a store customers trust at first glance, and want to buy from.</p>
+    </div>
+    <ul class="grid gap-4">
+      <li class="rv rv-r bg-white rounded-[24px] p-6 flex gap-5 items-start" style="border:2px solid var(--forest);--d:.1s"><span class="serif text-4xl leading-none" style="color:var(--coral)">✦</span><div><h3 class="serif text-2xl">A modern, clean look</h3><p class="mt-1 opacity-80">Your store looks as good as your products, not like a template from 2015.</p></div></li>
+      <li class="rv rv-r bg-white rounded-[24px] p-6 flex gap-5 items-start" style="border:2px solid var(--forest);--d:.25s"><span class="serif text-4xl leading-none" style="color:var(--coral)">✦</span><div><h3 class="serif text-2xl">Pages that catch the eye</h3><p class="mt-1 opacity-80">Homepage, product pages and banners that make visitors stop scrolling and click.</p></div></li>
+      <li class="rv rv-r bg-white rounded-[24px] p-6 flex gap-5 items-start" style="border:2px solid var(--forest);--d:.4s"><span class="serif text-4xl leading-none" style="color:var(--coral)">✦</span><div><h3 class="serif text-2xl">Perfect on every phone</h3><p class="mt-1 opacity-80">Most of your customers shop from their phone. Every pixel is checked there first.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="how" class="max-w-6xl mx-auto px-5 pt-16">
+  <h2 class="rv serif h-lg">How it <span class="wavy">works</span></h2>
+  <div class="mt-12 grid md:grid-cols-3 gap-10">
+    <div style="border-top:2px solid var(--forest);--d:.05s" class="rv pt-6">
+      <p class="serif text-5xl" style="color:var(--coral)">1</p>
+      <h3 class="serif text-2xl mt-3">Send me your store link</h3>
+      <p class="mt-3 opacity-80 leading-relaxed">On WhatsApp, in one message. No forms, no calls needed.</p>
+    </div>
+    <div style="border-top:2px solid var(--forest);--d:.2s" class="rv pt-6">
+      <p class="serif text-5xl" style="color:var(--coral)">2</p>
+      <h3 class="serif text-2xl mt-3">Get your free sales audit</h3>
+      <p class="mt-3 opacity-80 leading-relaxed">Within 24 hours I show you what’s costing you sales, and what I’d change first.</p>
+    </div>
+    <div style="border-top:2px solid var(--forest);--d:.35s" class="rv pt-6">
+      <p class="serif text-5xl" style="color:var(--coral)">3</p>
+      <h3 class="serif text-2xl mt-3">We grow, month by month</h3>
+      <p class="mt-3 opacity-80 leading-relaxed">I take care of the store and the growth work. You see the difference in your orders.</p>
+    </div>
+  </div>
+</section>
+
 <section id="services" class="py-24">
   <div class="max-w-6xl mx-auto px-5">
-    <h2 class="serif h-lg">Services & <span class="wavy">Packages</span></h2>
-    <p class="mt-5 text-lg max-w-2xl opacity-80">Every store is different. I start with a free audit, then send you a clear quote for exactly what your store needs.</p>
+    <h2 class="rv serif h-lg">Ways I can grow <span class="wavy">your store</span></h2>
+    <p class="rv mt-5 text-lg max-w-2xl opacity-80" style="--d:.15s">Every store is different. After the free audit, I send you a clear proposal: what I’ll do, and what it should bring you.</p>
 
     <div class="mt-14 grid md:grid-cols-3 gap-7 items-stretch">
-      <div class="bg-white border-2 border-[var(--peach)] rounded-[36px] p-8 flex flex-col shadow-[0_24px_50px_-30px_rgba(59,10,28,.5)]">
-        <h3 class="serif text-3xl">SEO & Sales Boost</h3>
-        <p class="mt-3 text-sm opacity-60">One-time project</p>
+      <div style="--d:.05s" class="rv bg-white border-2 border-[var(--peach)] rounded-[36px] p-8 flex flex-col shadow-[0_24px_50px_-30px_rgba(59,10,28,.5)]">
+        <h3 class="serif text-3xl">Get Found & Sell More</h3>
+        <p class="mt-3 text-sm opacity-60">One-time project · for a quick boost</p>
         <ul class="tick mt-6 flex-1">
-          <li>3 SEO-optimized blog articles</li>
-          <li>Meta titles, descriptions and Google indexing</li>
-          <li>Internal links to your product pages</li>
-          <li>“Bestseller” and urgency product badges</li>
-          <li>WhatsApp quick-order button</li>
+          <li>4–5 articles written to bring you visitors from Google</li>
+          <li>Your store and products show up properly on Google</li>
+          <li>Articles that lead readers straight to your products</li>
+          <li>“Bestseller” and “Almost gone” badges that push the sale</li>
+          <li>A WhatsApp button for quick orders</li>
         </ul>
-        <a class="btn mt-8 border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20SEO%20%26%20Sales%20Boost%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
+        <a class="btn mt-8 border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20Get%20Found%20%26%20Sell%20More%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
       </div>
 
-      <div class="dark relative rounded-[36px] p-8 flex flex-col md:-translate-y-5 text-[var(--peach-l)]" style="background:var(--forest)">
-        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">All in one</span>
-        <h3 class="serif text-3xl text-white">Full Store Growth</h3>
-        <p class="mt-3 text-sm opacity-60">Monthly</p>
+      <div class="rv dark relative rounded-[36px] p-8 flex flex-col md:-translate-y-5 text-[var(--peach-l)]" style="background:var(--forest);--d:.2s">
+        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Most growth</span>
+        <h3 class="serif text-3xl text-white">Your Growth Partner</h3>
+        <p class="mt-3 text-sm opacity-60">Monthly · the full package</p>
         <ul class="tick mt-6 flex-1">
-          <li>Everything in Monthly Store Care</li>
-          <li>New SEO blog articles every month</li>
-          <li>Email marketing: signup popup and campaigns</li>
-          <li>Seasonal campaigns like Black Friday</li>
-          <li>Conversion upgrades: loyalty points, badges, checkout</li>
+          <li>Everything in Store Care</li>
+          <li>New Google articles every month</li>
+          <li>Your email list, plus campaigns that bring sales</li>
+          <li>Black Friday and holiday campaigns, planned for you</li>
+          <li>Upgrades that raise sales: loyalty points, badges, a simpler checkout</li>
+          <li>Design refreshes that keep your store looking modern</li>
+          <li>A short monthly update: what we did and what it brought</li>
         </ul>
-        <a class="btn mt-8 bg-white" style="color:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20Full%20Store%20Growth%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
+        <a class="btn mt-8 bg-white" style="color:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20Growth%20Partner%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
       </div>
 
-      <div class="rounded-[36px] p-8 flex flex-col" style="background:var(--peach)">
-        <h3 class="serif text-3xl">Monthly Store Care</h3>
-        <p class="mt-3 text-sm opacity-70">Monthly</p>
+      <div class="rv rounded-[36px] p-8 flex flex-col" style="background:var(--peach);--d:.35s">
+        <h3 class="serif text-3xl">Store Care</h3>
+        <p class="mt-3 text-sm opacity-70">Monthly · I handle the store, you handle the business</p>
         <ul class="tick mt-6 flex-1">
-          <li>New product uploads and catalog management</li>
-          <li>Plugin and security updates with backups</li>
-          <li>Speed and cache optimization</li>
-          <li>Design tweaks and bug fixes</li>
+          <li>New products uploaded and your catalog kept tidy</li>
+          <li>Updates, security and backups, so nothing breaks</li>
+          <li>A fast store that doesn’t lose impatient visitors</li>
+          <li>Design touch-ups and fixes whenever you need them</li>
         </ul>
-        <a class="btn mt-8 text-white" style="background:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20Monthly%20Store%20Care%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
+        <a class="btn mt-8 text-white" style="background:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%20am%20interested%20in%20the%20Store%20Care%20package.%20My%20store%20link%20is%3A%20">Get a quote</a>
       </div>
     </div>
 
-    <p class="mt-12 text-center text-lg">Not sure what your store needs? <a class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20store%20audit.%20My%20store%20link%20is%3A%20">Book a free store audit →</a></p>
+    <p class="mt-12 text-center text-lg">Not sure what your store needs? <a class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20sales%20audit.%20My%20store%20link%20is%3A%20">Get a free sales audit →</a></p>
   </div>
 </section>
 
 <section id="about" class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">
-  <h2 class="serif h-lg">Hi, I’m <span class="blk" style="background:var(--coral);color:#fff">Bleona.</span></h2>
-  <div class="max-w-2xl"><p class="serif text-2xl md:text-[1.7rem] leading-snug">I hold a Bachelor’s degree in Business Informatics and worked in an enterprise Agile team at Deloitte, building email campaigns in Salesforce Marketing Cloud. Today I manage live e-commerce stores, including product catalogs, plugins, SEO, email marketing and fixes. Everything I do is focused on reliability, speed and growing your business.</p>
+  <h2 class="rv rv-l serif h-lg">Hi, I’m <span class="blk" style="background:var(--coral);color:#fff">Bleona.</span></h2>
+  <div class="rv max-w-2xl" style="--d:.15s"><p class="serif text-2xl md:text-[1.7rem] leading-snug">I studied Business Informatics and started out at Deloitte, building email campaigns in Salesforce Marketing Cloud. Now I bring that same thinking to online stores. I don’t just keep your store running: I look at what makes your customers buy, and what brings them back. And I have an eye for design: I notice what makes a store look trustworthy and modern, and what makes visitors leave.</p>
+    <p class="mt-6 text-lg opacity-85 leading-relaxed">You can always reach me on WhatsApp, and you’ll always know what I’m doing and why.</p>
     <a href="Case_Study_Babylicious_EN.pdf" target="_blank" rel="noopener" class="btn mt-8 border-2 hover:bg-[var(--forest)] hover:text-white" style="border-color:var(--forest)">Download my Case Study (PDF)</a></div>
 </section>
 
 <section id="contact" class="px-3 sm:px-5 pb-5"><div class="relative overflow-hidden rounded-[40px] text-[var(--peach-l)]" style="background:var(--forest)">
-  <div class="max-w-6xl mx-auto px-5 py-28 text-center">
+  <div class="rv max-w-6xl mx-auto px-5 py-28 text-center">
     <p class="hand text-4xl mb-4" style="color:var(--peach);transform:rotate(-2deg)">Let’s grow together.</p>
     <h2 class="serif h-xl max-w-4xl mx-auto">Ready to grow your <span class="blk" style="background:var(--coral);color:#fff">online store?</span></h2>
-    <p class="mt-8 text-lg max-w-xl mx-auto opacity-80">Send me your store link on WhatsApp and I will send you 2 free, actionable improvements within 24 hours.</p>
+    <p class="mt-8 text-lg max-w-xl mx-auto opacity-80">Send me your store link on WhatsApp. Within 24 hours I’ll send you 3 things that are costing you sales, from design to checkout, and how to fix them. Free, no commitment.</p>
     <a class="btn text-white mt-10 !text-lg !px-9 !py-4" style="background:var(--green)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20here%20is%20my%20store%20link%3A%20">Chat on WhatsApp</a>
     <p class="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-2"><a href="https://www.instagram.com/bleonadigitalstudio/" target="_blank" rel="noopener" class="underline underline-offset-4 decoration-2 hover:text-white">Instagram: @bleonadigitalstudio</a><a href="mailto:bleona.hitaj98@gmail.com" class="underline underline-offset-4 decoration-2 hover:text-white">bleona.hitaj98@gmail.com</a></p>
     <p class="hand mt-12 text-5xl md:text-6xl text-white" style="transform:rotate(-4deg)">Bleona</p>
@@ -296,6 +357,13 @@ document.addEventListener('mouseleave',()=>{d.style.opacity=g.style.opacity=0});
 (function f(){rx+=(x-rx)*.16;ry+=(y-ry)*.16;g.style.transform='translate('+rx+'px,'+ry+'px)';requestAnimationFrame(f)})();
 document.addEventListener('mouseover',e=>g.classList.toggle('big',!!e.target.closest('a,button,.pol figure')));
 }
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function countUp(el){if(calm)return;const n=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"",t0=performance.now(),dur=1600;
+(function step(t){const k=Math.min(1,Math.max(0,(t-t0)/dur)),e=1-Math.pow(1-k,3);el.textContent=pre+Math.round(n*e)+suf;if(k<1)requestAnimationFrame(step)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('in');x.target.querySelectorAll('[data-count]').forEach(countUp);io.unobserve(x.target)}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const prog=document.querySelector('.prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.transform='scaleX('+(h.scrollTop/((h.scrollHeight-h.clientHeight)||1))+')'},{passive:true});
 const hero=document.getElementById('hero'),hdr=document.getElementById('hdr'),intro=document.getElementById('intro');
 new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)hero.classList.add('go')}),{threshold:.25}).observe(hero);
 new IntersectionObserver(e=>e.forEach(x=>hdr.classList.toggle('hid',x.intersectionRatio>.55)),{threshold:[0,.55,1]}).observe(intro);
