@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maré Skin · Design concept by Bleona Hitaj</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7f1;--sand:#efe6da;--clay:#c8694a;--ink:#171a17;--sage:#8d9c86;--mist:#e3e8df;--line:rgba(23,26,23,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+em{font-style:italic;color:var(--clay)}
+
+/* ---------- header ---------- */
+header{position:fixed;top:16px;left:0;right:0;z-index:40}
+.pill{max-width:1240px;margin:0 auto;width:calc(100% - 32px);display:flex;align-items:center;justify-content:space-between;height:62px;padding:0 8px 0 24px;border-radius:99px;background:rgba(251,247,241,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid var(--line);box-shadow:0 10px 40px -20px rgba(23,26,23,.25)}
+.logo{font-family:Fraunces,serif;font-size:24px;font-weight:500;letter-spacing:-.03em}
+.logo i{color:var(--clay);font-style:normal}
+nav{display:flex;gap:4px;font-size:14px;font-weight:500}
+nav a{padding:9px 16px;border-radius:99px;transition:background .25s}
+nav a:hover{background:rgba(23,26,23,.06)}
+.tools{display:flex;align-items:center;gap:6px}
+.ib{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:background .2s}
+.ib:hover{background:rgba(23,26,23,.06)}
+.ib svg{width:20px;height:20px}
+.count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;padding:0 5px;border-radius:99px;background:var(--clay);color:#fff;font-size:10px;font-weight:600;display:grid;place-items:center;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.count.on{transform:scale(1)}
+.cart{display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--cream);padding:11px 18px;border-radius:99px;font-size:14px;font-weight:500;transition:transform .2s}
+.cart b{background:var(--clay);border-radius:99px;font-size:11px;padding:2px 8px;min-width:22px;text-align:center}
+.cart.bump{animation:bump .5s}
+@keyframes bump{30%{transform:scale(1.1)}60%{transform:scale(.96)}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;padding:120px 0 40px;display:flex;align-items:center;position:relative;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+.bl1{width:520px;height:520px;background:#f2c4a6;right:-80px;top:40px;animation:drift 14s ease-in-out infinite}
+.bl2{width:380px;height:380px;background:#cfd8c8;left:-120px;bottom:-60px;animation:drift 18s ease-in-out infinite reverse}
+@keyframes drift{50%{transform:translate(-40px,30px) scale(1.08)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;padding:8px 14px 8px 8px;border-radius:99px;background:#fff;border:1px solid var(--line)}
+.eyebrow span{background:var(--ink);color:var(--cream);border-radius:99px;padding:4px 10px;font-size:11px;letter-spacing:.08em}
+h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(54px,8.4vw,128px);line-height:.9;letter-spacing:-.05em;margin:26px 0 28px}
+h1 .w{display:inline-block;opacity:0;transform:translateY(40%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.lead{font-size:18px;line-height:1.6;color:rgba(23,26,23,.68);max-width:460px}
+.ctas{display:flex;gap:16px;margin-top:34px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 28px;border-radius:99px;font-weight:600;font-size:15px;transition:transform .3s,box-shadow .3s,background .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px -16px rgba(23,26,23,.55)}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .arr{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--clay);font-size:13px;transition:transform .3s}
+.dark:hover .arr{transform:rotate(-45deg)}
+.link{font-weight:600;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+
+.stage{position:relative;aspect-ratio:4/5;border-radius:220px 220px 32px 32px;background:linear-gradient(170deg,#f1dccb,#f7eee4 70%);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(23,26,23,.06)}
+.sun{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;left:15%;top:14%;background:radial-gradient(circle at 38% 32%,#f6d1b3,#dc8f66)}
+.spin{position:absolute;bottom:20px;right:20px;width:112px;height:112px;animation:rot 18s linear infinite}
+.spin text{font:600 9.4px Inter,sans-serif;letter-spacing:.24em;fill:var(--ink)}
+@keyframes rot{to{transform:rotate(360deg)}}
+.spin-c{position:absolute;bottom:56px;right:56px;width:40px;height:40px;border-radius:50%;background:var(--clay);display:grid;place-items:center;color:#fff;font-size:16px}
+.chip-f{position:absolute;left:18px;bottom:22px;background:rgba(255,255,255,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;padding:12px 16px;font-size:13px;display:flex;align-items:center;gap:12px;animation:bob 6s ease-in-out infinite;text-align:left}
+.chip-f .dot{width:36px;height:36px;border-radius:12px;background:var(--mist);display:grid;place-items:center}
+.chip-f strong{display:block;font-size:14px}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* ---------- bottles (product visuals) ---------- */
+.bottle{position:relative;border-radius:24px 24px 18px 18px;box-shadow:inset -16px 0 26px rgba(0,0,0,.08),inset 6px 0 12px rgba(255,255,255,.5),0 36px 44px -22px rgba(70,40,20,.5);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.bottle:before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:-20%;width:34%;height:22%;border-radius:8px 8px 3px 3px;background:var(--ink)}
+.bottle:after{content:"MARÉ";position:absolute;left:0;right:0;top:46%;text-align:center;font:600 10px/1 Inter,sans-serif;letter-spacing:.32em;opacity:.5}
+.bottle.round{border-radius:999px 999px 20px 20px}.bottle.round:before{top:-13%;height:15%;width:40%}
+.bottle.tube{border-radius:14px 14px 40px 40px}.bottle.tube:before{top:auto;bottom:-10%;height:12%;width:56%;border-radius:3px 3px 10px 10px}
+.bottle.jar{border-radius:18px}.bottle.jar:before{top:-16%;height:18%;width:100%;border-radius:10px 10px 4px 4px}
+.stage .bottle{position:absolute}
+.stage .b1{left:22%;bottom:12%;width:26%;height:44%}
+.stage .b2{left:51%;bottom:12%;width:30%;height:33%}
+
+/* ---------- ticker ---------- */
+.tickw{overflow:hidden;padding:30px 0 6px}
+.tick{background:var(--ink);color:var(--cream);overflow:hidden;padding:20px 0;transform:rotate(-1.2deg);margin:0 -10px}
+.tick div{display:flex;gap:42px;width:max-content;animation:m 30s linear infinite;font-family:Fraunces,serif;font-weight:300;font-size:26px}
+.tick span:nth-child(even){color:var(--clay)}
+@keyframes m{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section.s{padding:110px 0 0;scroll-margin-top:-20px}
+#news{scroll-margin-top:100px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(40px,5.2vw,72px);letter-spacing:-.045em;line-height:.95}
+.sub{max-width:360px;color:rgba(23,26,23,.65);line-height:1.6}
+
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:16px}
+.tile{border-radius:28px;overflow:hidden;position:relative;padding:26px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s cubic-bezier(.2,.8,.2,1);text-align:left}
+.tile:hover{transform:translateY(-4px)}
+.t-big{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#f1dccb,#f8f0e7);cursor:pointer}
+.t-big .vis{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-bottom:6%}
+.t-big .bottle{width:24%;height:52%}
+.t-big:hover .bottle{transform:translateY(-10px) rotate(-3deg)}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;padding:6px 12px;border-radius:99px;background:#fff;position:relative;z-index:2}
+.t-big .info{display:flex;justify-content:space-between;align-items:end;position:relative;z-index:2}
+.t-big h3{font-family:Fraunces,serif;font-weight:400;font-size:30px;letter-spacing:-.02em}
+.t-big p{font-size:14px;opacity:.6;margin-top:4px}
+.price{font-family:Fraunces,serif;font-size:28px}
+.add{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:22px;display:grid;place-items:center;transition:transform .3s}
+.add:hover{transform:rotate(90deg)}
+.t-dark{grid-column:span 2;background:var(--ink);color:var(--cream);cursor:pointer}
+.t-dark h3{font-family:Fraunces,serif;font-weight:300;font-size:34px;line-height:1.05;letter-spacing:-.03em;max-width:360px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.steps span{border:1px solid rgba(251,247,241,.3);border-radius:99px;padding:8px 14px;font-size:13px}
+.steps .go{background:var(--clay);border-color:var(--clay);color:#fff;font-weight:600}
+.t-sage{background:var(--mist)}
+.t-clay{background:var(--clay);color:#fff}
+.stat{font-family:Fraunces,serif;font-weight:300;font-size:64px;letter-spacing:-.04em;line-height:1}
+.t-sage p,.t-clay p{font-size:14px;line-height:1.5;opacity:.85}
+
+/* ---------- shop ---------- */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:10px 18px;border-radius:99px;border:1px solid rgba(23,26,23,.18);font-size:13px;font-weight:500;transition:all .25s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.sort{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(23,26,23,.6)}
+.sort select{appearance:none;-webkit-appearance:none;border:1px solid rgba(23,26,23,.18);border-radius:99px;padding:10px 36px 10px 16px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23171a17' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 14px center;font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 16px}
+.card{position:relative;animation:fadeUp .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}}
+.pic{position:relative;aspect-ratio:3/4;border-radius:26px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22%;cursor:pointer}
+.card:hover .pic .bottle{transform:translateY(-10px) rotate(-3deg)}
+.pic .tag{position:absolute;top:14px;left:14px}
+.heart{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.85);backdrop-filter:blur(6px);display:grid;place-items:center;z-index:2;transition:transform .2s}
+.heart:hover{transform:scale(1.08)}
+.heart svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.8;transition:fill .2s,stroke .2s}
+.heart.on svg{fill:var(--clay);stroke:var(--clay)}
+.heart.pop{animation:pop .45s}
+@keyframes pop{40%{transform:scale(1.3)}}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(23,26,23,.92);color:var(--cream);text-align:center;border-radius:99px;padding:13px;font-size:13px;font-weight:600;transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .2s;z-index:2}
+.card:hover .quick,.quick:focus-visible{transform:none}
+.quick.done{background:var(--sage)}
+.meta{display:flex;justify-content:space-between;align-items:start;margin-top:14px;gap:10px}
+.meta .nm{font-weight:500;cursor:pointer}
+.meta small{display:block;font-weight:400;font-size:13px;opacity:.55;margin-top:3px}
+.meta .pr{font-family:Fraunces,serif;font-size:19px;white-space:nowrap}
+.meta .pr s{font-size:14px;opacity:.45;margin-right:6px}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:rgba(23,26,23,.6)}
+
+/* ---------- newsletter ---------- */
+.news{margin:110px 0 0;border-radius:40px;background:var(--sand);padding:70px 40px;text-align:center}
+.news h2{max-width:720px;margin:0 auto}
+.news p{margin:18px auto 0;max-width:440px;color:rgba(23,26,23,.65);line-height:1.6}
+.mail{display:flex;max-width:460px;margin:30px auto 0;background:#fff;border-radius:99px;padding:6px;box-shadow:0 16px 40px -24px rgba(23,26,23,.4);border:1.5px solid transparent;transition:border-color .2s}
+.mail.err{border-color:var(--clay)}
+.mail input{flex:1;min-width:0;border:0;background:none;padding:0 18px;font-size:15px;outline:none}
+.code{display:none;margin:24px auto 0;padding:14px 22px;border:1.5px dashed var(--ink);border-radius:16px;font-weight:600;letter-spacing:.1em;width:max-content}
+.code.on{display:block;animation:fadeUp .5s}
+footer{padding:50px 0 34px;font-size:13px;color:rgba(23,26,23,.55)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- overlays ---------- */
+.scrim{position:fixed;inset:0;background:rgba(23,26,23,.35);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .4s;z-index:50}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:12px;right:12px;bottom:12px;width:min(440px,calc(100% - 24px));background:var(--cream);border-radius:28px;z-index:60;display:flex;flex-direction:column;transform:translateX(calc(100% + 24px));transition:transform .55s cubic-bezier(.2,.8,.2,1);box-shadow:0 30px 80px -30px rgba(23,26,23,.5)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:24px 26px 18px;border-bottom:1px solid var(--line)}
+.dh h3{font-family:Fraunces,serif;font-weight:400;font-size:28px;letter-spacing:-.02em}
+.dh h3 small{font-family:Inter,sans-serif;font-size:14px;opacity:.5;margin-left:6px}
+.x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:18px;transition:background .2s}
+.x:hover{background:rgba(23,26,23,.06)}
+.ship{padding:16px 26px;border-bottom:1px solid var(--line);font-size:13px}
+.ship .track{height:6px;border-radius:99px;background:var(--sand);margin-top:10px;overflow:hidden}
+.ship .track i{display:block;height:100%;background:var(--clay);border-radius:99px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.items{flex:1;overflow:auto;padding:8px 26px}
+.item{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);animation:fadeUp .4s}
+.thumb{width:76px;height:92px;border-radius:16px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px;overflow:hidden}
+.thumb .bottle{transform:scale(.9);box-shadow:inset -8px 0 14px rgba(0,0,0,.08),0 12px 16px -10px rgba(70,40,20,.5)}
+.thumb .bottle:after{display:none}
+.item h4{font-weight:500;font-size:15px}
+.item small{display:block;opacity:.55;font-size:13px;margin-top:2px}
+.qty{display:inline-flex;align-items:center;border:1px solid rgba(23,26,23,.18);border-radius:99px;margin-top:10px}
+.qty button{width:32px;height:32px;font-size:16px}
+.qty span{min-width:22px;text-align:center;font-size:14px;font-weight:600}
+.item .right{text-align:right;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between}
+.item .right strong{font-family:Fraunces,serif;font-weight:400;font-size:18px}
+.rm{font-size:12px;text-decoration:underline;opacity:.55}
+.rm:hover{opacity:1}
+.df{padding:20px 26px 24px;border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px;opacity:.7}
+.row.tot{opacity:1;font-size:18px;font-weight:600;margin:14px 0 18px}
+.row.tot span:last-child{font-family:Fraunces,serif;font-weight:400;font-size:24px}
+.full{width:100%}
+.blank{text-align:center;padding:60px 10px;color:rgba(23,26,23,.6)}
+.blank .ic{width:64px;height:64px;border-radius:50%;background:var(--sand);display:grid;place-items:center;margin:0 auto 16px;font-size:24px}
+.done-box{text-align:center;padding:50px 26px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.done-box .ic{width:76px;height:76px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-size:32px;margin-bottom:20px;animation:pop .6s}
+.done-box h4{font-family:Fraunces,serif;font-weight:400;font-size:32px;letter-spacing:-.02em}
+.done-box p{opacity:.65;margin-top:10px;line-height:1.6;max-width:300px}
+.mini{font-size:12px;padding:8px 14px;border-radius:99px;border:1px solid var(--ink);font-weight:600;margin-top:10px}
+.mini:hover{background:var(--ink);color:var(--cream)}
+
+.modal{position:fixed;left:50%;top:50%;width:min(940px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;background:var(--cream);border-radius:32px;z-index:60;transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:all .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 40px 100px -30px rgba(23,26,23,.55)}
+.modal.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.modal .x{position:absolute;top:18px;right:18px;z-index:3;background:var(--cream)}
+.qv{display:grid;grid-template-columns:1fr 1fr}
+.qv .vis{min-height:520px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:16%;border-radius:32px 0 0 32px;position:relative}
+.qv .vis .bottle{transform:scale(1.15)}
+.qv .body{padding:52px 44px 40px}
+.qv .kick{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--clay)}
+.qv h3{font-family:Fraunces,serif;font-weight:300;font-size:46px;letter-spacing:-.04em;line-height:1;margin:12px 0 10px}
+.qv .pp{font-family:Fraunces,serif;font-size:26px}
+.qv .desc{margin:18px 0 22px;line-height:1.65;color:rgba(23,26,23,.7)}
+.lbl{font-size:13px;font-weight:600;margin-bottom:10px}
+.sizes{display:flex;gap:8px;margin-bottom:22px}
+.size{padding:10px 18px;border-radius:99px;border:1px solid rgba(23,26,23,.2);font-size:14px;font-weight:500}
+.size.on{border-color:var(--ink);background:var(--ink);color:var(--cream)}
+.buy{display:flex;gap:10px;align-items:center}
+.buy .qty{margin-top:0;height:56px}
+.buy .qty button{width:40px;height:54px}
+.buy .btn{flex:1}
+.hl{width:56px;height:56px;border-radius:50%;border:1px solid rgba(23,26,23,.2);display:grid;place-items:center}
+.hl svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.8}
+.hl.on svg{fill:var(--clay);stroke:var(--clay)}
+.ingr{display:flex;flex-wrap:wrap;gap:6px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.ingr span{font-size:12px;padding:6px 11px;border-radius:99px;background:var(--mist)}
+
+.quiz{padding:52px 44px 44px;max-width:640px;margin:0 auto;text-align:center}
+.quiz .prog{display:flex;gap:6px;justify-content:center;margin-bottom:28px}
+.quiz .prog i{width:36px;height:4px;border-radius:99px;background:var(--sand);transition:background .3s}
+.quiz .prog i.on{background:var(--clay)}
+.quiz h3{font-family:Fraunces,serif;font-weight:300;font-size:40px;letter-spacing:-.035em;line-height:1.05}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.opt{padding:22px 18px;border-radius:20px;border:1px solid rgba(23,26,23,.15);background:#fff;text-align:left;font-weight:500;transition:all .25s}
+.opt small{display:block;font-weight:400;opacity:.55;margin-top:4px;font-size:13px}
+.opt:hover{border-color:var(--ink);transform:translateY(-2px)}
+.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0 24px}
+.rec div{background:#fff;border-radius:20px;padding:18px 12px 14px;font-size:13px;font-weight:500}
+.rec .thumb{margin:0 auto 10px;width:70px;height:80px}
+
+.search{position:fixed;top:12px;left:50%;width:min(720px,calc(100% - 24px));transform:translate(-50%,-20px);opacity:0;pointer-events:none;background:var(--cream);border-radius:28px;z-index:60;transition:all .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 30px 80px -30px rgba(23,26,23,.5)}
+.search.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.sbox{display:flex;align-items:center;gap:12px;padding:16px 18px 16px 24px;border-bottom:1px solid var(--line)}
+.sbox input{flex:1;border:0;background:none;font-family:Fraunces,serif;font-size:26px;font-weight:300;outline:none;min-width:0}
+.res{max-height:60vh;overflow:auto;padding:8px 14px 14px}
+.res button{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;width:100%;padding:10px;border-radius:16px;text-align:left}
+.res button:hover{background:#fff}
+.res .thumb{width:56px;height:64px;border-radius:12px;padding-bottom:8px}
+.res .hint{padding:18px 10px;font-size:14px;opacity:.6}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--cream);padding:14px 16px 14px 20px;border-radius:99px;display:flex;align-items:center;gap:14px;font-size:14px;z-index:80;transition:transform .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 50px -20px rgba(23,26,23,.6);max-width:calc(100% - 24px)}
+.toast.on{transform:translate(-50%,0)}
+.toast button{background:var(--clay);color:#fff;border-radius:99px;padding:8px 14px;font-size:13px;font-weight:600;white-space:nowrap}
+.fly{position:fixed;z-index:90;width:22px;height:22px;border-radius:50%;background:var(--clay);pointer-events:none;transition:transform .75s cubic-bezier(.5,-0.3,.7,1),opacity .75s}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+
+.annc{position:absolute;top:0;left:0;right:0;height:34px;display:grid;place-items:center;background:var(--ink);color:var(--cream);font-size:12.5px;letter-spacing:.02em;z-index:41}
+header{top:46px;transition:top .35s}
+body.scrolled header{top:12px}
+.hero{padding-top:150px}
+.trust{border-block:1px solid var(--line);background:#fff}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust .wrap>div{display:flex;gap:14px;align-items:center;padding:22px 10px;font-size:13px;color:rgba(23,26,23,.6)}
+.trust .wrap>div+div{border-left:1px solid var(--line);padding-left:24px}
+.trust svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.trust strong{display:block;color:var(--ink);font-weight:600;font-size:14px}
+.bottle{container-type:inline-size}
+.bottle:after{display:none}
+.lab{position:absolute;left:8%;right:8%;top:34%;text-align:center;font:600 7.5cqw/1.3 Inter,sans-serif;letter-spacing:.12em;color:rgba(23,26,23,.62)}
+.lab b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:16cqw;letter-spacing:-.01em;margin-bottom:6cqw;color:rgba(23,26,23,.8)}
+.lab em{display:block;font-style:normal;font-size:6cqw;margin-top:5cqw;opacity:.7;letter-spacing:.06em}
+.bottle.round .lab{top:40%}.bottle.jar .lab{top:24%}
+.thumb .lab{display:none}
+.stock{color:var(--clay)!important;opacity:1!important;font-weight:500!important}
+footer{padding:70px 0 30px;color:rgba(23,26,23,.6)}
+footer .wrap{display:block}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.fcols p{margin-top:12px;max-width:260px;line-height:1.6;font-size:14px}
+.fcols h5{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:12px}
+.fcols a{display:block;font-size:14px;padding:4px 0}
+.fcols a:hover{color:var(--ink)}
+.pays{display:flex;flex-wrap:wrap;gap:6px}
+.pays span{border:1px solid var(--line);border-radius:6px;padding:5px 9px;font-size:11px;font-weight:600;color:var(--ink);background:#fff}
+.fbot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;font-size:13px}
+@media (max-width:980px){.trust .wrap{grid-template-columns:1fr 1fr}.trust .wrap>div:nth-child(3){border-left:0;padding-left:10px}.trust .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}.fcols{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.annc{font-size:11px}.trust .wrap>div{padding:16px 6px;gap:10px}.trust .wrap>div+div{padding-left:14px}.trust svg{width:22px;height:22px}}
+
+/* ---------- routines ---------- */
+.routines{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rt{border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.rt:hover{transform:translateY(-4px)}
+.rt .for{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--clay)}
+.rt h3{font-family:Fraunces,serif;font-weight:400;font-size:32px;letter-spacing:-.03em;line-height:1}
+.rt ol{list-style:none;display:grid;gap:10px;flex:1}
+.rt li{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;background:rgba(255,255,255,.65);border-radius:16px;padding:8px 12px 8px 8px;font-size:14px;cursor:pointer;transition:background .2s}
+.rt li:hover{background:#fff}
+.rt li .thumb{width:54px;height:62px;border-radius:12px;padding-bottom:8px}
+.rt li small{display:block;opacity:.55;font-size:12px}
+.rt .btn{width:100%}
+
+/* ---------- ingredients ---------- */
+.ingw{background:var(--ink);color:var(--cream);border-radius:40px;padding:80px 0}
+.ingw h2 em{color:#f0a283}
+.ingw .sub{color:rgba(251,247,241,.6)}
+.ings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ing{border:1px solid rgba(251,247,241,.14);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:background .3s,border-color .3s}
+.ing:hover{background:rgba(251,247,241,.05);border-color:rgba(251,247,241,.3)}
+.ing .orb{width:46px;height:46px;border-radius:50%}
+.ing h3{font-family:Fraunces,serif;font-weight:400;font-size:26px;letter-spacing:-.02em}
+.ing p{font-size:14px;line-height:1.6;opacity:.7;flex:1}
+.ing .in{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;opacity:.9}
+.ing .in button{border:1px solid rgba(251,247,241,.3);border-radius:99px;padding:6px 12px;font-size:12px;transition:all .2s}
+.ing .in button:hover{background:var(--cream);color:var(--ink)}
+
+/* ---------- mobile menu ---------- */
+.menu-btn{display:none}
+.mlinks{padding:20px 26px;display:grid;gap:4px}
+.mlinks a{font-family:Fraunces,serif;font-size:34px;font-weight:300;letter-spacing:-.03em;padding:8px 0;border-bottom:1px solid var(--line)}
+
+/* ---------- checkout ---------- */
+.co{position:fixed;inset:0;background:var(--cream);z-index:70;overflow:auto;opacity:0;pointer-events:none;transform:translateY(24px);transition:all .45s cubic-bezier(.2,.8,.2,1)}
+.co.on{opacity:1;pointer-events:auto;transform:none}
+.co-top{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(251,247,241,.9);backdrop-filter:blur(10px);z-index:2}
+.co-top .secure{font-size:13px;opacity:.6;display:flex;gap:8px;align-items:center}
+.co-grid{max-width:1120px;margin:0 auto;padding:40px 28px 80px;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:start}
+.co h2{font-size:clamp(40px,5vw,60px);margin-bottom:26px}
+fieldset{border:0;padding:26px 0;border-top:1px solid var(--line)}
+legend{font-family:Fraunces,serif;font-size:22px;font-weight:400;letter-spacing:-.02em;margin-bottom:16px;padding:0}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500}
+.f.wide{grid-column:1/-1}
+.f input,.f select,.f textarea{border:1px solid rgba(23,26,23,.18);background:#fff;border-radius:14px;padding:14px 16px;font-size:15px;font-weight:400;outline:none;transition:border-color .2s,box-shadow .2s;width:100%}
+.f textarea{resize:vertical;min-height:70px;font-family:inherit}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(23,26,23,.06)}
+.f.bad input,.f.bad select{border-color:var(--clay)}
+.f .msg{display:none;color:var(--clay);font-size:12px;font-weight:500}
+.f.bad .msg{display:block}
+.opt2{display:grid;gap:10px}
+.radio{display:flex;align-items:center;gap:14px;border:1px solid rgba(23,26,23,.18);background:#fff;border-radius:16px;padding:16px 18px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.radio:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.radio input{accent-color:var(--ink);width:18px;height:18px}
+.radio div{flex:1;font-size:15px;font-weight:500}
+.radio small{display:block;font-weight:400;opacity:.55;font-size:13px;margin-top:2px}
+.radio b{font-family:Fraunces,serif;font-weight:400;font-size:17px}
+.place{width:100%;margin-top:26px;padding:20px}
+.sum{position:sticky;top:92px;background:#fff;border-radius:28px;padding:28px;border:1px solid var(--line)}
+.sum h3{font-family:Fraunces,serif;font-weight:400;font-size:24px;margin-bottom:10px}
+.sum .item{grid-template-columns:60px 1fr auto;padding:12px 0}
+.sum .thumb{width:60px;height:70px;position:relative;overflow:visible}
+.sum .thumb .n{position:absolute;top:-6px;right:-6px;background:var(--ink);color:#fff;font-size:11px;border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center}
+.promo{display:flex;gap:8px;margin:16px 0 18px}
+.promo input{flex:1;min-width:0;border:1px solid rgba(23,26,23,.18);border-radius:12px;padding:12px 14px;font-size:14px;outline:none;text-transform:uppercase}
+.promo button{border-radius:12px;padding:0 18px;background:var(--sand);font-weight:600;font-size:14px}
+.promo-msg{font-size:12px;margin:-10px 0 12px;font-weight:500}
+.ok{color:#5c7a52}
+.success{max-width:620px;margin:0 auto;padding:90px 28px;text-align:center}
+.success .ic{width:84px;height:84px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-size:36px;margin:0 auto 24px;animation:pop .6s}
+.success h2{margin-bottom:14px}
+.success p{opacity:.7;line-height:1.7}
+.success .box{background:#fff;border-radius:24px;padding:22px 26px;margin:28px 0;text-align:left;border:1px solid var(--line)}
+.success .box div{display:flex;justify-content:space-between;padding:6px 0;font-size:14px}
+
+@media (max-width:980px){
+  .routines,.ings{grid-template-columns:1fr 1fr}
+  .co-grid{grid-template-columns:1fr;gap:20px}.sum{position:static;order:-1}
+  .menu-btn{display:grid}
+}
+@media (max-width:640px){
+  .routines,.ings{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr}
+  .ingw{padding:56px 0;border-radius:28px}
+  .co-top{padding:14px 18px}.co-grid{padding:24px 18px 60px}
+}
+@media (max-width:980px){
+  nav{display:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .stage{max-width:440px;width:100%;margin:0 auto}
+  .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .quick{transform:none;padding:10px;font-size:12px}
+  .qv{grid-template-columns:1fr}.qv .vis{min-height:320px;border-radius:32px 32px 0 0}.qv .body{padding:32px 24px}
+}
+@media (max-width:560px){
+  .bento{grid-template-columns:minmax(0,1fr)}
+  .t-big,.t-dark{grid-column:span 1}
+  .news{padding:50px 22px}
+  .wrap{padding:0 18px}
+  .spin,.spin-c{display:none}
+  .cart span.t{display:none}.cart{padding:11px 14px}
+  .ib{width:40px;height:40px}
+  .pill{padding-left:18px}
+  .opts{grid-template-columns:1fr}.quiz{padding:44px 22px 30px}.quiz h3{font-size:32px}
+  .rec{grid-template-columns:1fr 1fr 1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 .w{opacity:1;transform:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="annc">Free delivery on orders over €60 · Cash on delivery available</div>
+<header><div class="pill">
+  <a href="#" class="logo">Maré<i>.</i></a>
+  <nav><a href="#shop">Shop</a><a href="#routines">Routines</a><a href="#ingredients">Ingredients</a><a href="#news">Offers</a></nav>
+  <div class="tools">
+    <button class="ib menu-btn" id="openMenu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg></button>
+    <button class="ib" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+    <button class="ib" id="openWish" aria-label="Favourites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z"/></svg><span class="count" id="wishCount">0</span></button>
+    <button class="cart" id="openCart"><span class="t">Bag</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><b id="cartCount">0</b></button>
+  </div>
+</div></header>
+
+<section class="hero">
+  <div class="blob bl1"></div><div class="blob bl2"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span>NEW</span>SPF 50 Shield, now in stock</span>
+      <h1><span class="w">Skincare</span> <span class="w" style="animation-delay:.1s">that</span><br><span class="w" style="animation-delay:.2s">keeps</span> <span class="w" style="animation-delay:.3s">it</span> <span class="w" style="animation-delay:.4s"><em>simple.</em></span></h1>
+      <p class="lead">Vegan formulas with Mediterranean ingredients, for every skin type. Cleanse, treat, protect. That’s it.</p>
+      <div class="ctas">
+        <a href="#shop" class="btn dark">Shop all products <span class="arr">→</span></a>
+        <button class="link" data-quiz>Not sure? Take the skin quiz</button>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="sun"></div>
+      <div class="bottle b1" style="background:linear-gradient(180deg,#fffaf4,#ebdfd0)"><span class="lab"><b>Maré</b>VITAMIN C<br>SERUM<em>30 ml · 1.0 fl oz</em></span></div>
+      <div class="bottle b2 round" style="background:linear-gradient(180deg,#c3cdbc,#8d9c86)"><span class="lab"><b>Maré</b>DAILY<br>MOISTURISER<em>50 ml</em></span></div>
+      <button class="chip-f" data-open="serum"><div><strong>Vitamin C Serum</strong>Our bestseller · €29 →</div></button>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap">
+  <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><span><strong>Delivery in 24–48h</strong>All over Albania</span></div>
+  <div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><span><strong>Cash on delivery</strong>Or pay by card</span></div>
+  <div><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg><span><strong>14-day returns</strong>No questions asked</span></div>
+  <div><svg viewBox="0 0 24 24"><path d="M12 21c-4-3-7-6.5-7-10.5C5 6 8 3 12 3s7 3 7 7.5c0 4-3 7.5-7 10.5z"/><path d="M12 8v6M9 11h6"/></svg><span><strong>Vegan & cruelty-free</strong>Dermatologist tested</span></div>
+</div></div>
+
+<section class="s" id="shop">
+  <div class="wrap">
+    <div class="sh rv"><h2>Shop <em>all</em></h2><p class="sub">8 products. Everything your skin needs, nothing it doesn’t.</p></div>
+    <div class="bar">
+      <div class="chips" id="chips">
+        <button class="chip on" data-f="all">All</button>
+        <button class="chip" data-f="glow">Glow</button>
+        <button class="chip" data-f="hydration">Hydration</button>
+        <button class="chip" data-f="sensitive">Sensitive skin</button>
+        <button class="chip" data-f="sun">Sun care</button>
+      </div>
+      <label class="sort">Sort by <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="s" id="routines">
+  <div class="wrap">
+    <div class="sh rv"><h2>Shop by <em>routine</em></h2><p class="sub">Three steps, picked for your skin. Add the whole routine in one tap, or <button class="link" data-quiz style="font-size:inherit">take the quiz</button>.</p></div>
+    <div class="routines" id="routinesGrid"></div>
+  </div>
+</section>
+
+<section class="s" id="ingredients">
+  <div class="wrap"><div class="ingw rv"><div class="wrap">
+    <div class="sh"><h2>Our key <em>ingredients</em></h2><p class="sub">What each one does for your skin, and which products it’s in.</p></div>
+    <div class="ings" id="ingGrid"></div>
+  </div></div></div>
+</section>
+
+<div class="wrap">
+  <div class="news rv" id="news">
+    <h2>Get 10% off your <em>first order.</em></h2>
+    <p>Sign up for new products, offers and skin tips. One email a month, at most.</p>
+    <form class="mail" id="mail" novalidate><input type="email" placeholder="Your email" aria-label="Email" required><button class="btn dark" style="padding:13px 24px">Join</button></form>
+    <div class="code" id="code">Your code: HELLOMARE10</div>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><span class="logo">Maré<i>.</i></span><p>Simple, vegan skincare with Mediterranean ingredients.</p></div>
+    <div><h5>Shop</h5><a href="#shop">All products</a><a href="#routines">Routines</a><a href="#shop" data-filter="glow">Bestsellers</a><a href="#news">Offers</a></div>
+    <div><h5>Help</h5><a href="#">Delivery</a><a href="#">Returns</a><a href="#">FAQ</a><a href="#">Contact</a></div>
+    <div><h5>We accept</h5><div class="pays"><span>Cash</span><span>VISA</span><span>Mastercard</span><span>Bank</span></div></div>
+  </div>
+  <div class="fbot"><span>© 2026 Maré Skin</span><span>Design by <a href="https://bleonadigital.com" style="text-decoration:underline">Bleona Hitaj</a></span></div>
+</div></footer>
+
+<!-- overlays -->
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cart" aria-label="Your bag">
+  <div class="dh"><h3>Your bag<small id="cartLabel"></small></h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div id="cartBody" style="flex:1;display:flex;flex-direction:column;min-height:0"></div>
+</aside>
+
+<aside class="drawer" id="wish" aria-label="Favourites">
+  <div class="dh"><h3>Favourites</h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="items" id="wishBody"></div>
+</aside>
+
+<div class="modal" id="qv" role="dialog" aria-modal="true" aria-label="Product details"><button class="x" data-close aria-label="Close">✕</button><div id="qvBody"></div></div>
+<div class="modal" id="quiz" role="dialog" aria-modal="true" aria-label="Skin quiz" style="width:min(720px,calc(100% - 24px))"><button class="x" data-close aria-label="Close">✕</button><div class="quiz" id="quizBody"></div></div>
+
+<div class="search" id="search" role="dialog" aria-label="Search">
+  <div class="sbox"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" placeholder="Search serums, SPF, cleanser…" autocomplete="off"><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="res" id="res"></div>
+</div>
+
+<aside class="drawer" id="menu" aria-label="Menu">
+  <div class="dh"><h3>Menu</h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <nav class="mlinks"><a href="#shop" data-close>Shop</a><a href="#routines" data-close>Routines</a><a href="#ingredients" data-close>Ingredients</a><a href="#news" data-close>Offers</a></nav>
+</aside>
+
+<div class="co" id="co" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div class="co-top"><span class="logo">Maré<i>.</i></span><span class="secure"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Secure checkout</span><button class="x" data-close aria-label="Close checkout">✕</button></div>
+  <div id="coBody"></div>
+</div>
+
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastBtn">View bag</button></div>
+
+<script>
+const P=[
+ {id:'serum',lab:'VITAMIN C<br>SERUM',name:'Vitamin C Serum',sub:'for brighter skin',sizes:[['30 ml',29],['50 ml',42]],bg:'#f1e4d6',grad:'#fffaf4,#ebdfd0',shape:'',w:32,h:56,tags:['glow'],badge:'Bestseller',stock:'Only 6 left',desc:'A lightweight daily serum with 15% vitamin C and sea fennel that fades dull spots and gives skin a fresh, even glow in four weeks.',ingr:['15% Vitamin C','Sea fennel','Hyaluronic acid','Vegan']},
+ {id:'moist',lab:'DAILY<br>MOISTURISER',name:'Daily Moisturiser',sub:'24h hydration',sizes:[['50 ml',34],['100 ml',52]],bg:'#e3e8df',grad:'#c3cdbc,#8d9c86',shape:'round',w:40,h:44,tags:['hydration','sensitive'],desc:'A soft, fast-absorbing cream with olive squalane and aloe that keeps skin hydrated all day without feeling heavy.',ingr:['Olive squalane','Aloe vera','Ceramides','Fragrance-free']},
+ {id:'clean',lab:'GENTLE<br>CLEANSER',name:'Gentle Cleanser',sub:'for every skin type',sizes:[['150 ml',19],['300 ml',29]],bg:'#f4dccd',grad:'#f8cfb4,#dc8f66',shape:'',w:28,h:60,tags:['sensitive'],badge:'−20%',was:24,desc:'A low-foam gel cleanser that removes makeup and SPF while keeping the skin barrier calm and comfortable.',ingr:['Oat extract','Glycerin','Chamomile','pH balanced']},
+ {id:'spf',lab:'SPF 50<br>SHIELD',name:'SPF 50 Shield',sub:'no white cast',sizes:[['50 ml',26]],bg:'#ebe7e0',grad:'#ffffff,#e4e0d8',shape:'tube',w:34,h:52,tags:['sun'],badge:'New',desc:'Invisible daily sun protection with a silky finish that sits perfectly under makeup. Reef-friendly filters.',ingr:['SPF 50 · PA++++','Niacinamide','Reef-friendly','Water-resistant']},
+ {id:'mask',lab:'SEA CLAY<br>MASK',name:'Sea Clay Mask',sub:'weekly reset',sizes:[['75 ml',31]],bg:'#dfe3e6',grad:'#d6dde0,#a9b6bc',shape:'jar',w:44,h:30,tags:['glow'],desc:'A 10-minute mineral clay mask that clears pores and leaves skin smooth, soft and ready for your serum.',ingr:['Kaolin clay','Spirulina','Zinc','Vegan']},
+ {id:'mist',lab:'HYDRATING<br>MIST',name:'Hydrating Mist',sub:'refresh anytime',sizes:[['100 ml',22]],bg:'#e9e1ec',grad:'#efe6f0,#c9b8cc',shape:'',w:26,h:58,tags:['hydration'],desc:'A fine mist of rose water and hyaluronic acid to refresh tired skin through the day, even over makeup.',ingr:['Rose water','Hyaluronic acid','Cucumber','Alcohol-free']},
+ {id:'night',lab:'NIGHT<br>REPAIR OIL',name:'Night Repair Oil',sub:'wake up glowing',sizes:[['30 ml',38]],bg:'#efdcc9',grad:'#f3c98f,#c98a3e',shape:'round',w:30,h:42,tags:['glow','hydration'],badge:'Bestseller',stock:'Low stock',desc:'A silky overnight oil with bakuchiol and prickly pear seed that repairs while you sleep. Wake up to plumper skin.',ingr:['Bakuchiol','Prickly pear','Rosehip','Vegan']},
+ {id:'balm',lab:'CALMING<br>BALM',name:'Calming Balm',sub:'for red, reactive skin',sizes:[['50 ml',28]],bg:'#e2e9e4',grad:'#e6efe8,#b5c8ba',shape:'jar',w:42,h:28,tags:['sensitive'],desc:'A rich balm with centella and calendula that soothes redness and protects dry, sensitive patches.',ingr:['Centella','Calendula','Shea butter','Fragrance-free']}
+];
+const byId=id=>P.find(p=>p.id===id);
+const eur=n=>'€'+(Math.round(n*100)/100).toFixed(n%1?2:0);
+const bottle=(p,scale=1)=>`<div class="bottle ${p.shape}" style="width:${p.w*scale}%;height:${p.h*scale}%;background:linear-gradient(180deg,${p.grad})"><span class="lab"><b>Maré</b>${p.lab}<em>${p.sizes[0][0]}</em></span></div>`;
+const thumb=p=>`<div class="thumb" style="background:${p.bg}"><div class="bottle ${p.shape}" style="width:${Math.min(p.w*1.4,60)}%;height:${p.h*1.05}%;background:linear-gradient(180deg,${p.grad})"></div></div>`;
+const heartSvg='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z"/></svg>';
+
+/* state (kept for this visitor in this browser) */
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('mare_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('mare_'+k,JSON.stringify(v))}catch(e){}}};
+let cart=store.get('cart',[]);   // [{id,size,qty}]
+let wish=store.get('wish',[]);   // [id]
+let filter='all',sort='featured';
+const FREE=60;
+
+/* ---------- product grid ---------- */
+function renderGrid(){
+  let list=P.filter(p=>filter==='all'||p.tags.includes(filter));
+  if(sort==='low')list=[...list].sort((a,b)=>a.sizes[0][1]-b.sizes[0][1]);
+  if(sort==='high')list=[...list].sort((a,b)=>b.sizes[0][1]-a.sizes[0][1]);
+  grid.innerHTML=list.length?list.map((p,i)=>`
+   <article class="card" style="animation-delay:${i*.06}s">
+     <div class="pic" style="background:${p.bg}" data-open="${p.id}">
+       ${p.badge?`<span class="tag" ${p.was?'style="background:var(--clay);color:#fff"':''}>${p.badge}</span>`:''}
+       <button class="heart ${wish.includes(p.id)?'on':''}" data-heart="${p.id}" aria-label="Save ${p.name} to favourites">${heartSvg}</button>
+       ${bottle(p)}
+       <button class="quick" data-add="${p.id}">Quick add +</button>
+     </div>
+     <div class="meta"><div class="nm" data-open="${p.id}">${p.name}<small>${p.sizes[0][0]} · ${p.sub}</small>${p.stock?`<small class="stock">${p.stock}</small>`:''}</div><span class="pr">${p.was?`<s>€${p.was}</s>`:''}${eur(p.sizes[0][1])}</span></div>
+   </article>`).join(''):'<p class="empty">No products here yet.</p>';
+}
+
+/* ---------- cart ---------- */
+const priceOf=(id,size)=>{const p=byId(id);return (p.sizes.find(s=>s[0]===size)||p.sizes[0])[1]};
+const cartQty=()=>cart.reduce((a,i)=>a+i.qty,0);
+const subtotal=()=>cart.reduce((a,i)=>a+priceOf(i.id,i.size)*i.qty,0);
+function addToCart(id,size,qty=1,from){
+  const p=byId(id);size=size||p.sizes[0][0];
+  const line=cart.find(i=>i.id===id&&i.size===size);
+  line?line.qty+=qty:cart.push({id,size,qty});
+  save();updateBadges();fly(from);
+  const b=document.getElementById('openCart');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+  toast(`${p.name} added to your bag`,'View bag',()=>open('cart'));
+}
+function setQty(idx,d){cart[idx].qty+=d;if(cart[idx].qty<1)cart.splice(idx,1);save();updateBadges();renderCart()}
+function renderCart(){
+  const n=cartQty(),sub=subtotal(),left=Math.max(0,FREE-sub);
+  cartLabel.textContent=n?`(${n})`:'';
+  if(!n){cartBody.innerHTML=`<div class="blank"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></div><p>Your bag is empty.</p><button class="btn dark" style="margin-top:20px" data-close-go="#shop">Start shopping</button></div>`;return}
+  cartBody.innerHTML=`
+   <div class="ship">${left?`Add <strong>${eur(left)}</strong> more for free delivery`:'<strong>You’ve unlocked free delivery</strong>'}<div class="track"><i style="width:${Math.min(100,sub/FREE*100)}%"></i></div></div>
+   <div class="items">${cart.map((i,k)=>{const p=byId(i.id);return `
+     <div class="item">${thumb(p)}
+       <div><h4>${p.name}</h4><small>${i.size}</small><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Less">−</button><span>${i.qty}</span><button data-q="${k}" data-d="1" aria-label="More">+</button></div></div>
+       <div class="right"><strong>${eur(priceOf(i.id,i.size)*i.qty)}</strong><button class="rm" data-rm="${k}">Remove</button></div>
+     </div>`}).join('')}</div>
+   <div class="df">
+     <div class="row"><span>Subtotal</span><span>${eur(sub)}</span></div>
+     <div class="row"><span>Shipping</span><span>${left?'€4.90':'Free'}</span></div>
+     <div class="row tot"><span>Total</span><span>${eur(sub+(left?4.9:0))}</span></div>
+     <button class="btn dark full" id="checkout">Checkout <span class="arr">→</span></button>
+   </div>`;
+}
+function checkout(){
+  cart=[];save();updateBadges();
+  cartLabel.textContent='';
+  cartBody.innerHTML=`<div class="done-box"><div class="ic">✓</div><h4>Thank you!</h4><p>This is a design concept, so no real order was placed. In a real store, this is where the order confirmation would go.</p><button class="btn dark" style="margin-top:24px" data-close>Continue browsing</button></div>`;
+}
+
+/* ---------- favourites ---------- */
+function toggleWish(id,el){
+  const on=!wish.includes(id);
+  wish=on?[...wish,id]:wish.filter(w=>w!==id);
+  save();updateBadges();
+  document.querySelectorAll(`[data-heart="${id}"]`).forEach(h=>{h.classList.toggle('on',on);h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop')});
+  toast(on?`${byId(id).name} saved to favourites`:'Removed from favourites',on?'View':null,()=>open('wish'));
+  if(document.getElementById('wish').classList.contains('on'))renderWish();
+}
+function renderWish(){
+  wishBody.innerHTML=wish.length?wish.map(id=>{const p=byId(id);return `
+   <div class="item">${thumb(p)}
+     <div><h4>${p.name}</h4><small>${p.sizes[0][0]} · ${eur(p.sizes[0][1])}</small><button class="mini" data-add="${p.id}">Add to bag</button></div>
+     <div class="right"><span></span><button class="rm" data-heart="${p.id}">Remove</button></div>
+   </div>`}).join(''):`<div class="blank"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z"/></svg></div><p>No favourites yet.<br>Tap the heart on any product to save it here.</p></div>`;
+}
+
+/* ---------- quick view ---------- */
+function quickView(id){
+  const p=byId(id);let size=p.sizes[0][0],qty=1;
+  const draw=()=>{
+    qvBody.innerHTML=`<div class="qv">
+     <div class="vis" style="background:${p.bg}">${p.badge?`<span class="tag" style="position:absolute;top:22px;left:22px">${p.badge}</span>`:''}${bottle(p,.85)}</div>
+     <div class="body">
+       <p class="kick">${p.tags.map(t=>({glow:'Glow',hydration:'Hydration',sensitive:'Sensitive skin',sun:'Sun care'})[t]).join(' · ')}</p>
+       <h3>${p.name}</h3>
+       <p class="pp">${eur(priceOf(id,size))}</p>
+       <p class="desc">${p.desc}</p>
+       ${p.sizes.length>1?`<p class="lbl">Size</p><div class="sizes">${p.sizes.map(s=>`<button class="size ${s[0]===size?'on':''}" data-size="${s[0]}">${s[0]}</button>`).join('')}</div>`:''}
+       <div class="buy">
+         <div class="qty"><button data-qq="-1" aria-label="Less">−</button><span>${qty}</span><button data-qq="1" aria-label="More">+</button></div>
+         <button class="btn dark" id="qvAdd">Add to bag · ${eur(priceOf(id,size)*qty)}</button>
+         <button class="hl ${wish.includes(id)?'on':''}" data-heart="${id}" aria-label="Save to favourites">${heartSvg}</button>
+       </div>
+       <div class="ingr">${p.ingr.map(x=>`<span>${x}</span>`).join('')}</div>
+     </div></div>`;
+    qvBody.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{size=b.dataset.size;draw()});
+    qvBody.querySelectorAll('[data-qq]').forEach(b=>b.onclick=()=>{qty=Math.max(1,qty+ +b.dataset.qq);draw()});
+    document.getElementById('qvAdd').onclick=e=>{addToCart(id,size,qty,e.currentTarget);close()};
+  };
+  draw();open('qv');
+}
+
+/* ---------- quiz ---------- */
+const Q=[
+ {q:'How does your skin feel by midday?',o:[['Tight & dry','Needs more moisture','dry'],['Shiny','Especially the T-zone','oily'],['Red or itchy','Reacts easily','sensitive'],['Pretty balanced','Just a bit dull','normal']]},
+ {q:'What would you love to change?',o:[['Dullness','I want a glow','glow'],['Dryness','Soft, plump skin','hydration'],['Redness','Calm, even skin','calm'],['Sun damage','Protect & prevent','sun']]}
+];
+function quiz(step=0,ans=[]){
+  const dots=`<div class="prog">${[0,1,2].map(i=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>`;
+  if(step<Q.length){
+    quizBody.innerHTML=dots+`<h3>${Q[step].q}</h3><div class="opts">${Q[step].o.map(o=>`<button class="opt" data-a="${o[2]}">${o[0]}<small>${o[1]}</small></button>`).join('')}</div>`;
+    quizBody.querySelectorAll('.opt').forEach(b=>b.onclick=()=>quiz(step+1,[...ans,b.dataset.a]));
+  }else{
+    const [type,goal]=ans;
+    const mid={glow:'serum',hydration:'night',calm:'balm',sun:'serum'}[goal];
+    const last=goal==='sun'||type!=='dry'?'spf':'moist';
+    const first=type==='sensitive'||goal==='calm'?'clean':(type==='oily'?'mask':'clean');
+    const ids=[...new Set([first,mid,last])];
+    const total=ids.reduce((a,id)=>a+byId(id).sizes[0][1],0);
+    quizBody.innerHTML=dots+`<h3>Your routine is <em>ready.</em></h3><p style="margin-top:12px;opacity:.65">Three steps picked for your skin.</p>
+      <div class="rec">${ids.map((id,i)=>`<div>${thumb(byId(id))}${i+1} · ${byId(id).name}</div>`).join('')}</div>
+      <button class="btn dark" id="addRoutine">Add routine to bag · ${eur(total)}</button><br><button class="link" style="margin-top:18px" id="redo">Retake the quiz</button>`;
+    document.getElementById('addRoutine').onclick=e=>{ids.forEach(id=>{const l=cart.find(i=>i.id===id&&i.size===byId(id).sizes[0][0]);l?l.qty++:cart.push({id,size:byId(id).sizes[0][0],qty:1})});save();updateBadges();fly(e.currentTarget);close();toast('Your routine was added to the bag','View bag',()=>open('cart'))};
+    document.getElementById('redo').onclick=()=>quiz();
+  }
+}
+
+/* ---------- search ---------- */
+function renderSearch(){
+  const t=q.value.trim().toLowerCase();
+  const list=t?P.filter(p=>(p.name+' '+p.sub+' '+p.tags.join(' ')+' '+p.ingr.join(' ')).toLowerCase().includes(t)):P.slice(0,4);
+  res.innerHTML=(t?'':'<p class="hint">Popular right now</p>')+(list.length?list.map(p=>`<button data-open="${p.id}">${thumb(p)}<span><strong style="font-weight:500">${p.name}</strong><br><small style="opacity:.55">${p.sub}</small></span><span style="font-family:Fraunces,serif">${eur(p.sizes[0][1])}</span></button>`).join(''):`<p class="hint">Nothing found for “${t.replace(/</g,'&lt;')}”. Try “serum” or “SPF”.</p>`);
+}
+
+
+/* ---------- routines & ingredients ---------- */
+const ROUT=[
+ {name:'Morning Glow',for:'For dull or tired skin',steps:['clean','serum','spf'],bg:'#f1e4d6'},
+ {name:'Calm & Soothe',for:'For red, sensitive skin',steps:['clean','balm','spf'],bg:'#e2e9e4'},
+ {name:'Deep Hydration',for:'For dry, tight skin',steps:['mist','night','moist'],bg:'#ece4ee'}
+];
+function renderRoutines(){
+  routinesGrid.innerHTML=ROUT.map((r,k)=>{const tot=r.steps.reduce((a,id)=>a+byId(id).sizes[0][1],0);return `
+   <div class="rt rv in" style="background:${r.bg}">
+     <div><p class="for">${r.for}</p><h3 style="margin-top:8px">${r.name}</h3></div>
+     <ol>${r.steps.map((id,i)=>{const p=byId(id);return `<li data-open="${id}">${thumb(p)}<span>${i+1} · ${p.name}<small>${p.sub}</small></span><span style="font-family:Fraunces,serif">${eur(p.sizes[0][1])}</span></li>`}).join('')}</ol>
+     <button class="btn dark" data-routine="${k}">Add routine · ${eur(tot)}</button>
+   </div>`}).join('');
+}
+const ING=[
+ {n:'Vitamin C',c:'#f6c48f',d:'Brightens dull skin and fades dark spots, for a fresher, more even glow.',in:['serum']},
+ {n:'Hyaluronic acid',c:'#bcd3e0',d:'Holds water in the skin, so it looks plump, smooth and hydrated all day.',in:['serum','mist']},
+ {n:'Bakuchiol',c:'#e8b77c',d:'A gentle, plant-based alternative to retinol that smooths fine lines overnight.',in:['night']},
+ {n:'Centella',c:'#b5c8ba',d:'Calms redness and helps a stressed skin barrier recover.',in:['balm']},
+ {n:'Olive squalane',c:'#c3cdbc',d:'A light oil from Mediterranean olives that locks in moisture without clogging pores.',in:['moist']},
+ {n:'Kaolin clay',c:'#d6dde0',d:'Draws out excess oil and clears pores, without leaving skin dry.',in:['mask']}
+];
+function renderIngredients(){
+  ingGrid.innerHTML=ING.map(g=>`<div class="ing"><span class="orb" style="background:radial-gradient(circle at 35% 30%,#fff8,${g.c})"></span><h3>${g.n}</h3><p>${g.d}</p><div class="in">Found in ${g.in.map(id=>`<button data-open="${id}">${byId(id).name}</button>`).join('')}</div></div>`).join('');
+}
+function addRoutine(ids,from){
+  ids.forEach(id=>{const sz=byId(id).sizes[0][0];const l=cart.find(i=>i.id===id&&i.size===sz);l?l.qty++:cart.push({id,size:sz,qty:1})});
+  save();updateBadges();fly(from);toast('Routine added to your bag','View bag',()=>open('cart'));
+}
+
+/* ---------- checkout ---------- */
+let promo=null,ship='standard',pay='cod';
+const SHIPPING={standard:['Standard delivery','2–3 working days, all of Albania',4.9],express:['Express in Tirana','Same day if you order before 14:00',7.9]};
+function totals(){
+  const sub=subtotal(),disc=promo?Math.round(sub*0.10*100)/100:0;
+  const sh=ship==='express'?7.9:(sub>=FREE?0:4.9);
+  return {sub,disc,sh,total:Math.max(0,sub-disc+sh)};
+}
+function renderSummary(){
+  const t=totals();
+  return `<h3>Order summary</h3>
+   ${cart.map(i=>{const p=byId(i.id);return `<div class="item">${thumb(p).replace('</div></div>','</div><span class="n">'+i.qty+'</span></div>')}<div><h4>${p.name}</h4><small>${i.size}</small></div><div class="right" style="justify-content:center"><strong>${eur(priceOf(i.id,i.size)*i.qty)}</strong></div></div>`}).join('')}
+   <div class="promo"><input id="promoIn" placeholder="Discount code" value="${promo||''}" aria-label="Discount code"><button type="button" id="promoBtn">Apply</button></div>
+   <p class="promo-msg ${promo?'ok':''}" id="promoMsg">${promo?'✓ '+promo+' applied: 10% off':''}</p>
+   <div class="row"><span>Subtotal</span><span>${eur(t.sub)}</span></div>
+   ${t.disc?`<div class="row ok"><span>Discount</span><span>−${eur(t.disc)}</span></div>`:''}
+   <div class="row"><span>Shipping</span><span>${t.sh?eur(t.sh):'Free'}</span></div>
+   <div class="row tot"><span>Total</span><span>${eur(t.total)}</span></div>`;
+}
+function renderCheckout(){
+  if(!cartQty()){coBody.innerHTML=`<div class="success"><h2>Your bag is <em>empty.</em></h2><p>Add a few favourites first.</p><button class="btn dark" style="margin-top:24px" data-close-go="#shop">Back to the shop</button></div>`;return}
+  const t=totals();
+  coBody.innerHTML=`<div class="co-grid">
+   <form id="coForm" novalidate>
+     <h2>Check<em>out</em></h2>
+     <fieldset><legend>1 · Contact</legend><div class="fg">
+       <label class="f wide">Email<input name="email" type="email" autocomplete="email" placeholder="you@email.com"><span class="msg">Please enter a valid email.</span></label>
+       <label class="f">Full name<input name="name" autocomplete="name" placeholder="Name Surname"><span class="msg">Please enter your name.</span></label>
+       <label class="f">Phone<input name="phone" type="tel" autocomplete="tel" placeholder="+355 6X XXX XXXX"><span class="msg">Please enter a valid phone number.</span></label>
+     </div></fieldset>
+     <fieldset><legend>2 · Delivery</legend><div class="fg">
+       <label class="f wide">Address<input name="address" autocomplete="street-address" placeholder="Street, building, apartment"><span class="msg">Please enter your address.</span></label>
+       <label class="f">City<select name="city"><option value="">Choose a city</option>${['Tirana','Durrës','Vlorë','Shkodër','Elbasan','Korçë','Fier','Berat','Sarandë','Other'].map(c=>`<option>${c}</option>`).join('')}</select><span class="msg">Please choose a city.</span></label>
+       <label class="f">Notes for the courier<input name="notes" placeholder="Optional"></label>
+     </div>
+     <div class="opt2" style="margin-top:16px">${Object.entries(SHIPPING).map(([k,v])=>`<label class="radio"><input type="radio" name="ship" value="${k}" ${ship===k?'checked':''}><div>${v[0]}<small>${v[1]}</small></div><b>${k==='standard'&&subtotal()>=FREE?'Free':eur(v[2])}</b></label>`).join('')}</div>
+     </fieldset>
+     <fieldset><legend>3 · Payment</legend><div class="opt2">
+       <label class="radio"><input type="radio" name="pay" value="cod" ${pay==='cod'?'checked':''}><div>Cash on delivery<small>Pay the courier when your order arrives</small></div></label>
+       <label class="radio"><input type="radio" name="pay" value="pos" ${pay==='pos'?'checked':''}><div>Card on delivery<small>The courier brings a card terminal</small></div></label>
+       <label class="radio"><input type="radio" name="pay" value="bank" ${pay==='bank'?'checked':''}><div>Bank transfer<small>We send the details after you order</small></div></label>
+     </div></fieldset>
+     <button class="btn dark place" id="placeBtn">Place order · ${eur(t.total)} <span class="arr">→</span></button>
+   </form>
+   <aside class="sum" id="sum">${renderSummary()}</aside>
+  </div>`;
+  const form=document.getElementById('coForm');
+  form.addEventListener('change',e=>{if(e.target.name==='ship'){ship=e.target.value;refreshTotals()}if(e.target.name==='pay')pay=e.target.value});
+  form.addEventListener('input',e=>{const f=e.target.closest('.f');if(f)f.classList.remove('bad')});
+  form.onsubmit=placeOrder;
+  wirePromo();
+}
+function refreshTotals(){document.getElementById('sum').innerHTML=renderSummary();document.getElementById('placeBtn').innerHTML=`Place order · ${eur(totals().total)} <span class="arr">→</span>`;wirePromo()}
+function wirePromo(){
+  const b=document.getElementById('promoBtn'),inp=document.getElementById('promoIn');
+  const apply=()=>{const v=inp.value.trim().toUpperCase();const m=document.getElementById('promoMsg');
+    if(v==='HELLOMARE10'){promo=v;refreshTotals()}else{promo=null;refreshTotals();const m2=document.getElementById('promoMsg');m2.textContent=v?'This code isn’t valid. Try HELLOMARE10.':'';m2.className='promo-msg';m2.style.color='var(--clay)';document.getElementById('promoIn').value=v}};
+  b.onclick=apply;inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();apply()}};
+}
+function placeOrder(e){
+  e.preventDefault();const f=e.currentTarget,v=n=>f.elements[n].value.trim();let first=null;
+  const check=(n,ok)=>{const el=f.elements[n].closest('.f');el.classList.toggle('bad',!ok);if(!ok&&!first)first=f.elements[n]};
+  check('email',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email')));
+  check('name',v('name').length>1);
+  check('phone',v('phone').replace(/\D/g,'').length>=8);
+  check('address',v('address').length>3);
+  check('city',!!v('city'));
+  if(first){first.focus();first.scrollIntoView({behavior:'smooth',block:'center'});toast('Please check the highlighted fields');return}
+  const t=totals(),no='MS-'+Math.floor(10000+Math.random()*89999),name=v('name').split(' ')[0];
+  const lines=cart.map(i=>`${i.qty} × ${byId(i.id).name}`).join(', ');
+  const payTxt={cod:'Cash on delivery',pos:'Card on delivery',bank:'Bank transfer'}[pay];
+  cart=[];promo=null;save();updateBadges();toast_.classList.remove('on');
+  coBody.innerHTML=`<div class="success"><div class="ic">✓</div><h2>Thank you, <em>${name.replace(/</g,'&lt;')}.</em></h2>
+    <p>Your order is confirmed. We’ll call you on the number you gave us to confirm before delivery.</p>
+    <div class="box"><div><span>Order</span><strong>${no}</strong></div><div><span>Items</span><span style="text-align:right;max-width:60%">${lines}</span></div><div><span>Delivery</span><span>${SHIPPING[ship][0]}, ${v('city')}</span></div><div><span>Payment</span><span>${payTxt}</span></div><div><span>Total</span><strong>${eur(t.total)}</strong></div></div>
+    <button class="btn dark" data-close>Continue shopping</button>
+    <p style="font-size:12px;margin-top:22px;opacity:.5">Demo store: no payment was taken and no order was sent.</p></div>`;
+  document.getElementById('co').scrollTop=0;
+}
+
+/* ---------- open / close ---------- */
+let current=null,lastFocus=null;
+function open(id){
+  if(current&&current!==id)document.getElementById(current).classList.remove('on');
+  current=id;lastFocus=document.activeElement;
+  if(id==='cart')renderCart();if(id==='wish')renderWish();if(id==='co'){renderCheckout();document.getElementById('co').scrollTop=0}if(id==='search'){renderSearch();setTimeout(()=>q.focus(),200)}
+  document.getElementById(id).classList.add('on');scrim.classList.add('on');document.body.classList.add('lock');
+}
+function close(){
+  if(!current)return;document.getElementById(current).classList.remove('on');scrim.classList.remove('on');document.body.classList.remove('lock');current=null;
+  if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+
+/* ---------- helpers ---------- */
+function save(){store.set('cart',cart);store.set('wish',wish)}
+function updateBadges(){cartCount.textContent=cartQty();const w=document.getElementById('wishCount');w.textContent=wish.length;w.classList.toggle('on',wish.length>0)}
+let tt;function toast(msg,label,fn){toastMsg.textContent=msg;toastBtn.style.display=label?'':'none';if(label){toastBtn.textContent=label;toastBtn.onclick=()=>{fn();hide()}}toast_.classList.add('on');clearTimeout(tt);tt=setTimeout(hide,3200);function hide(){toast_.classList.remove('on')}}
+const toast_=document.getElementById('toast');
+function fly(from){
+  if(!from||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const a=from.getBoundingClientRect(),b=document.getElementById('openCart').getBoundingClientRect();
+  const d=document.createElement('div');d.className='fly';d.style.left=(a.left+a.width/2-11)+'px';d.style.top=(a.top+a.height/2-11)+'px';document.body.appendChild(d);
+  requestAnimationFrame(()=>{d.style.transform=`translate(${b.left+b.width/2-a.left-a.width/2}px,${b.top+b.height/2-a.top-a.height/2}px) scale(.4)`;d.style.opacity='.2'});
+  setTimeout(()=>d.remove(),800);
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-add],[data-heart],[data-open],[data-quiz],[data-routine],[data-close],[data-close-go],[data-q],[data-rm],[data-f],[data-filter],#checkout');
+  if(!t)return;
+  if(t.dataset.add){e.stopPropagation();addToCart(t.dataset.add,null,1,t);if(t.classList.contains('quick')){t.textContent='Added ✓';t.classList.add('done');setTimeout(()=>{t.textContent='Quick add +';t.classList.remove('done')},1400)}return}
+  if(t.dataset.heart){e.stopPropagation();toggleWish(t.dataset.heart,t);return}
+  if(t.dataset.open){quickView(t.dataset.open);return}
+  if(t.hasAttribute('data-quiz')){quiz();open('quiz');return}
+  if(t.dataset.routine){addRoutine(ROUT[+t.dataset.routine].steps,t);return}
+  if(t.dataset.closeGo){close();document.querySelector(t.dataset.closeGo).scrollIntoView({behavior:'smooth'});return}
+  if(t.hasAttribute('data-close')){close();if(t.getAttribute('href')){e.preventDefault();const el=document.querySelector(t.getAttribute('href'));setTimeout(()=>el&&el.scrollIntoView({behavior:'smooth'}),250)}return}
+  if(t.dataset.q){setQty(+t.dataset.q,+t.dataset.d);return}
+  if(t.dataset.rm){cart.splice(+t.dataset.rm,1);save();updateBadges();renderCart();return}
+  if(t.dataset.f||t.dataset.filter){filter=t.dataset.f||t.dataset.filter;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.f===filter));renderGrid();return}
+  if(t.id==='checkout'){open('co');return}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')close();
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tile[role=button]')){e.preventDefault();e.target.click()}
+  if(e.key==='/'&&!current&&!e.target.matches('input')){e.preventDefault();open('search')}
+});
+scrim.onclick=close;
+openCart.onclick=()=>open('cart');openMenu.onclick=()=>open('menu');openWish.onclick=()=>open('wish');openSearch.onclick=()=>open('search');
+q.oninput=renderSearch;
+const sortEl=document.getElementById('sort');sortEl.onchange=()=>{sort=sortEl.value;renderGrid()};
+document.getElementById('mail').onsubmit=e=>{
+  e.preventDefault();const f=e.currentTarget,v=f.querySelector('input').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){f.classList.add('err');toast('Please enter a valid email');return}
+  f.classList.remove('err');f.style.display='none';document.getElementById('code').classList.add('on');toast('Welcome to Maré. Your 10% code is below');
+};
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+renderGrid();renderRoutines();renderIngredients();updateBadges();
+addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>30),{passive:true});
+</script>
+</body>
+</html>
