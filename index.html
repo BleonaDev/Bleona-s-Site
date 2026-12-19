@@ -150,9 +150,6 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 .xbtn .ar{width:1.7rem;height:1.7rem}
 .js h2.rv{opacity:1;translate:none;transition:none}
 /* cards come up in 3D, then follow the mouse */
-.js .pk.rv,.js .os.rv{translate:none;transform:perspective(1100px) translateY(70px) rotateX(16deg);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
-.js .pk.rv.in,.js .os.rv.in{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
-.pk.in.t,.os.in.t{transition:transform .25s ease-out!important}
 /* case study photos open up */
 .js .work.rv img{clip-path:inset(100% 0 0 0);scale:1.18;transition:clip-path 1.2s cubic-bezier(.7,0,.2,1) .15s,scale 1.6s cubic-bezier(.2,.7,.2,1) .15s}
 .js .work.rv.in img{clip-path:inset(0);scale:1}
@@ -217,7 +214,6 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 <main id="top">
 <section id="intro" class="intro">
   <div class="absolute right-5" style="top:5.5rem"><div class="lang"><a href="al.html" hreflang="sq"  aria-label="Shqip">AL</a><a href="index.html" hreflang="en" style="background:var(--forest);color:#fff" aria-label="English">EN</a></div></div>
-  <div class="xwrap"><a href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Redesign%20%28from%20350%20%E2%82%AC%29.%20My%20store%20link%20is%3A%20" target="_blank" rel="noopener" class="xbtn">Explore 350 € package <span class="ar" aria-hidden="true">→</span></a></div>
   <div class="relative ii">
     <p class="wm">Bleona</p>
     <p class="wm2">Digital Studio</p>
@@ -298,7 +294,6 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
       <div class="rv pk " style="border:2px solid var(--forest);--d:0.05s">
         <p class="text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">One time · Full redesign</p>
         <h3 class="serif text-3xl mt-2">Store Redesign</h3>
-        <p class="pr"><small class="fr">Starting from</small>350 €<small>one time</small></p>
         <p class="who">Your outdated website, rebuilt. I redesign your store from top to bottom and give you a modern, up-to-date website that customers trust at first glance.</p>
         <ul class="tick">
           <li>A full redesign: new look, made for the phone</li>
@@ -307,12 +302,11 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
           <li>Google basics: titles, descriptions, images</li>
           <li>3–4 new blog articles written for Google</li>
         </ul>
-        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Redesign%20%28from%20350%20%E2%82%AC%29.%20My%20store%20link%20is%3A%20">Learn more</a><a class="btn pk2b" href="babylicious-before-after.html">See the example <span>→</span></a></div>
+        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Redesign.%20My%20store%20link%20is%3A%20">Get a quote</a><a class="btn pk2b" href="babylicious-before-after.html">See the example <span>→</span></a></div>
       </div>
       <div class="rv pk dark" style="background:var(--forest);color:var(--peach-l);--d:0.15s">
         <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Biggest growth</span><p class="text-sm font-bold uppercase tracking-widest" style="color:var(--peach)">Monthly · Care + Google + Email</p>
         <h3 class="serif text-3xl mt-2 text-white">Store Growth</h3>
-        <p class="pr text-white">450 €<small>/ month</small></p>
         <p class="who">Everything in Store Care, plus more visitors from Google and email campaigns that bring customers back.</p>
         <ul class="tick">
           <li>Everything in Store Care</li>
@@ -321,12 +315,11 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
           <li>Product pages improved for Google</li>
           <li>Links and site health checked monthly</li>
         </ul>
-        <a class="btn mt-8" style="background:#fff;color:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Growth%20%28450%20%E2%82%AC/month%29.%20My%20store%20link%20is%3A%20">Get Store Growth</a>
+        <a class="btn mt-8" style="background:#fff;color:var(--forest)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Growth.%20My%20store%20link%20is%3A%20">Get a quote</a>
       </div>
       <div class="rv pk " style="background:var(--peach-l);--d:0.25s">
         <p class="text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">Monthly · Web maintenance</p>
         <h3 class="serif text-3xl mt-2">Store Care</h3>
-        <p class="pr">250 €<small>/ month</small></p>
         <p class="who">I handle the store, you handle the business.</p>
         <ul class="tick">
           <li>New products uploaded with photos and descriptions</li>
@@ -335,7 +328,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
           <li>Updates, security checks and backups</li>
           <li>A short monthly report of what I did</li>
         </ul>
-        <a class="btn mt-8" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Care%20%28250%20%E2%82%AC/month%29.%20My%20store%20link%20is%3A%20">Get Store Care</a>
+        <a class="btn mt-8" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Care.%20My%20store%20link%20is%3A%20">Get a quote</a>
       </div>
     </div>
 
@@ -353,7 +346,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
         <span class="os-pm">New · Sells 24/7</span>
         <h4 class="serif">AI Sales Assistant</h4>
         <p class="os-p">It replies to your customers on WhatsApp and Instagram in seconds, recommends the right product and sends the link to order, even at 2 a.m.</p>
-        <div class="os-row"><a class="os-btn" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20to%20know%20more%20about%20the%20AI%20Sales%20Assistant.%20My%20store%20link%20is%3A%20">Ask about it <span>→</span></a><a class="os-cert" href="https://app.diplomasafe.com/en-US/certificates/d9dab85f65d4d0d4d573acc49f9081650d801dc71" target="_blank" rel="noopener">✓ Certified in Building AI Agents ↗</a></div>
+        <div class="os-row"><a class="os-btn" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20to%20know%20more%20about%20the%20AI%20Sales%20Assistant.%20My%20store%20link%20is%3A%20">Get a quote <span>→</span></a><a class="os-cert" href="https://app.diplomasafe.com/en-US/certificates/d9dab85f65d4d0d4d573acc49f9081650d801dc71" target="_blank" rel="noopener">✓ Certified in Building AI Agents ↗</a></div>
       </article>
     </div>
 
@@ -409,7 +402,6 @@ fitShots();addEventListener('load',fitShots);addEventListener('resize',fitShots)
 const hero=document.getElementById('hero'),hdr=document.getElementById('hdr'),intro=document.getElementById('intro');
 new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)hero.classList.add('go')}),{threshold:.25}).observe(hero);
 new IntersectionObserver(e=>e.forEach(x=>hdr.classList.toggle('hid',x.intersectionRatio>.55)),{threshold:[0,.55,1]}).observe(intro);
-(function(){if(!calm&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.pk,.os').forEach(c=>{c.addEventListener('mousemove',e=>{if(!c.classList.contains('in'))return;const r=c.getBoundingClientRect();c.classList.add('t');c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*7+'deg');c.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*7+'deg')});c.addEventListener('mouseleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');setTimeout(()=>c.classList.remove('t'),250)})})})();
 </script>
 </body>
 </html>
