@@ -180,6 +180,10 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 .pk2b{border:2px solid var(--forest);color:var(--forest);background:#fff;display:inline-flex;align-items:center;gap:.4rem}
 .pk2b span{display:inline-grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--coral);color:#fff;font-size:.8rem;transition:transform .2s}.pk2b:hover span{transform:translateX(3px)}
 @media (max-width:380px){.pk2{grid-template-columns:1fr}}
+.pk .pr small.fr{display:block;margin:0 0 .25rem;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.os-note{margin-top:.7rem;font-size:.82rem;opacity:.75}
+.tick li .em{display:inline-block;background:var(--coral);color:#fff;font-weight:700;border-radius:10px;padding:.35rem .7rem;line-height:1.4;box-shadow:0 8px 18px -10px rgba(215,38,61,.8)}
+.tick li:has(.em):before{margin-top:.35rem}
 .eye{border:2px solid var(--forest);border-radius:26px;padding:1.4rem 1.7rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
 .eye-n{color:var(--leaf);font-size:1.3rem;transform:rotate(-2deg);display:inline-block}
 .eye-h{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15}
@@ -213,7 +217,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 <main id="top">
 <section id="intro" class="intro">
   <div class="absolute right-5" style="top:5.5rem"><div class="lang"><a href="al.html" hreflang="sq"  aria-label="Shqip">AL</a><a href="index.html" hreflang="en" style="background:var(--forest);color:#fff" aria-label="English">EN</a></div></div>
-  <div class="xwrap"><a href="#services" class="xbtn">Explore 300 € package <span class="ar" aria-hidden="true">→</span></a></div>
+  <div class="xwrap"><a href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Redesign%20%28from%20350%20%E2%82%AC%29.%20My%20store%20link%20is%3A%20" target="_blank" rel="noopener" class="xbtn">Explore 350 € package <span class="ar" aria-hidden="true">→</span></a></div>
   <div class="relative ii">
     <p class="wm">Bleona</p>
     <p class="wm2">Digital Studio</p>
@@ -231,9 +235,8 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
       </h1>
       <p class="mt-9 text-lg max-w-md leading-relaxed opacity-85">You focus on your business. I make your online store look modern and sell more: more people finding you on Google, more visitors finishing their order, and more customers buying again.</p>
       <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
-        <a class="btn text-white" style="background:var(--forest)" href="#services">See the packages ↓</a>
-        <a class="btn border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20sales%20audit.%20My%20store%20link%20is%3A%20">Free Sales Audit</a>
-        <a href="#case-study" class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]">See Real Results ↓</a>
+        <a class="btn text-white" style="background:var(--green)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20sales%20audit.%20My%20store%20link%20is%3A%20">Get a free audit on WhatsApp</a>
+        <a class="btn border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" href="#services">See the packages ↓</a>
         <p class="hand basis-full text-2xl" style="color:var(--leaf);transform:rotate(-1.5deg)">Send me your store link: I’ll show you 3 things costing you sales, free, in 24 hours</p>
       </div>
     </div>
@@ -267,12 +270,12 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
   <p class="rv mt-4 text-lg max-w-2xl opacity-80" style="--d:.15s">A few things I built for Babylicious, an Albanian baby & kids store I’ve been growing since April 2026.</p>
 
   <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-    <article class="rv work" style="--d:.05s"><img src="images/babylicious-paketim-dhurate.jpg" alt="Christmas gift wrapping option with a letter from Santa" loading="lazy"><div><p class="wk">01 · Gift wrapping</p><h3>A letter from Santa</h3><p>A Christmas gift-wrap option at checkout, with the child’s name. A small extra that raises every order.</p></div></article>
-    <article class="rv work" style="--d:.15s"><img src="images/babylicious-filtrat.jpg" alt="New product filters by age, price and brand" loading="lazy"><div><p class="wk">02 · New filters</p><h3>Find it in seconds</h3><p>Filters by age, price and brand, so parents find the right product fast.</p></div></article>
-    <article class="rv work" style="--d:.25s"><img src="images/babylicious-checkout-pas.jpg" alt="New checkout in Albanian with clear steps" loading="lazy"><div><p class="wk">03 · New checkout</p><h3>Fewer abandoned carts</h3><p>In Albanian, with clear steps and made for the phone. More people finish their order.</p></div></article>
-    <article class="rv work" style="--d:.05s"><img src="images/babylicious-pike-besnikerie.jpg" alt="Loyalty points earned with every order" loading="lazy"><div><p class="wk">04 · Loyalty points</p><h3>Customers who come back</h3><p>Points on every order, used on the next one. One order becomes two, then three.</p></div></article>
-    <article class="rv work" style="--d:.15s"><img src="images/babylicious-blog.jpg" alt="Blog articles written to be found on Google" loading="lazy"><div><p class="wk">05 · Blog articles</p><h3>Visitors from Google</h3><p>Articles that answer what parents search for, and lead them to the products. Free visitors, every month.</p></div></article>
-    <article class="rv work" style="--d:.25s"><img src="images/babylicious-email-marketing.jpg" alt="Black Friday signup popup and campaign email" loading="lazy"><div><p class="wk">06 · Email marketing</p><h3>Emails that sell</h3><p>A signup popup and branded campaigns. This is what drove the Black Friday results above.</p></div></article>
+    <article class="rv work" style="--d:.05s"><img src="images/babylicious-email-marketing.jpg" alt="Black Friday signup popup and campaign email" loading="lazy"><div><p class="wk">01 · Email marketing</p><h3>Emails that sell</h3><p>A signup popup and branded campaigns. This is what drove the Black Friday results above.</p></div></article>
+    <article class="rv work" style="--d:.15s"><img src="images/babylicious-blog.jpg" alt="Blog articles written to be found on Google" loading="lazy"><div><p class="wk">02 · Blog articles</p><h3>Visitors from Google</h3><p>Articles that answer what parents search for, and lead them to the products. Free visitors, every month.</p></div></article>
+    <article class="rv work" style="--d:.25s"><img src="images/babylicious-pike-besnikerie.jpg" alt="Loyalty points earned with every order" loading="lazy"><div><p class="wk">03 · Loyalty points</p><h3>Customers who come back</h3><p>Points on every order, used on the next one. One order becomes two, then three.</p></div></article>
+    <article class="rv work" style="--d:.05s"><img src="images/babylicious-checkout-pas.jpg" alt="New checkout in Albanian with clear steps" loading="lazy"><div><p class="wk">04 · New checkout</p><h3>Fewer abandoned carts</h3><p>In Albanian, with clear steps and made for the phone. More people finish their order.</p></div></article>
+    <article class="rv work" style="--d:.15s"><img src="images/babylicious-filtrat.jpg" alt="New product filters by age, price and brand" loading="lazy"><div><p class="wk">05 · New filters</p><h3>Find it in seconds</h3><p>Filters by age, price and brand, so parents find the right product fast.</p></div></article>
+    <article class="rv work" style="--d:.25s"><img src="images/babylicious-paketim-dhurate.jpg" alt="Christmas gift wrapping option with a letter from Santa" loading="lazy"><div><p class="wk">06 · Gift wrapping</p><h3>A letter from Santa</h3><p>A Christmas gift-wrap option at checkout, with the child’s name. A small extra that raises every order.</p></div></article>
   </div>
 
   <div class="rv mt-8 flex flex-wrap items-center justify-between gap-3 text-sm opacity-80">
@@ -282,9 +285,11 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
   </div>
 </section>
 
+
+<!-- TESTIMONIAL: when Fabiola sends her words, paste them here. -->
 <section aria-label="Design" class="max-w-6xl mx-auto px-5 pt-8"><div class="rv eye"><div><p class="hand eye-n">my secret weapon</p><h3 class="serif eye-h">People buy with their <span class="blk text-white" style="background:var(--coral)">eyes first.</span></h3><p class="eye-p">I have an eye for the details that make a store feel premium, and I know how to rebuild what looks dated or confusing.</p></div><a href="https://bleonadigital.com/concept" target="_blank" rel="noopener" class="eye-a">See a redesign example <span>↗</span></a></div></section>
 
-<section id="services" class="py-24">
+<section id="services" class="py-24" style="padding-bottom:2.5rem">
   <div class="max-w-6xl mx-auto px-5">
     <h2 class="rv serif h-lg">Explore your <span class="wavy">best fit.</span></h2>
     <p class="rv mt-5 text-lg max-w-2xl opacity-80" style="--d:.15s">Explore the packages and choose what fits your store. One time or monthly, no long contracts.</p>
@@ -292,8 +297,8 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     <div class="mt-12 grid md:grid-cols-3 gap-8 items-stretch">
       <div class="rv pk " style="border:2px solid var(--forest);--d:0.05s">
         <p class="text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">One time · Full redesign</p>
-        <h3 class="serif text-3xl mt-2">Explore</h3>
-        <p class="pr">300 €<small>one time</small></p>
+        <h3 class="serif text-3xl mt-2">Store Redesign</h3>
+        <p class="pr"><small class="fr">Starting from</small>350 €<small>one time</small></p>
         <p class="who">Your outdated website, rebuilt. I redesign your store from top to bottom and give you a modern, up-to-date website that customers trust at first glance.</p>
         <ul class="tick">
           <li>A full redesign: new look, made for the phone</li>
@@ -302,15 +307,16 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
           <li>Google basics: titles, descriptions, images</li>
           <li>3–4 new blog articles written for Google</li>
         </ul>
-        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20the%20Explore%20package%20%28300%20%E2%82%AC%29.%20My%20store%20link%20is%3A%20">Learn more</a><a class="btn pk2b" href="babylicious-before-after.html">See the example <span>→</span></a></div>
+        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27m%20interested%20in%20Store%20Redesign%20%28from%20350%20%E2%82%AC%29.%20My%20store%20link%20is%3A%20">Learn more</a><a class="btn pk2b" href="babylicious-before-after.html">See the example <span>→</span></a></div>
       </div>
       <div class="rv pk dark" style="background:var(--forest);color:var(--peach-l);--d:0.15s">
-        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Biggest growth</span><p class="text-sm font-bold uppercase tracking-widest" style="color:var(--peach)">Monthly · Care + Google</p>
+        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Biggest growth</span><p class="text-sm font-bold uppercase tracking-widest" style="color:var(--peach)">Monthly · Care + Google + Email</p>
         <h3 class="serif text-3xl mt-2 text-white">Store Growth</h3>
         <p class="pr text-white">450 €<small>/ month</small></p>
-        <p class="who">Everything in Store Care, plus more visitors from Google every month.</p>
+        <p class="who">Everything in Store Care, plus more visitors from Google and email campaigns that bring customers back.</p>
         <ul class="tick">
           <li>Everything in Store Care</li>
+          <li><span class="em">✉ Email marketing every month: offers, holidays, Black Friday</span></li>
           <li>New SEO blog articles every month</li>
           <li>Product pages improved for Google</li>
           <li>Links and site health checked monthly</li>
@@ -354,7 +360,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     <p class="mt-16 text-center text-lg">Not sure where to start? <a class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=Hi%20Bleona%2C%20I%27d%20like%20a%20free%20sales%20audit.%20My%20store%20link%20is%3A%20">Get a free sales audit →</a></p>
   </div>
 </section>
-<section id="about" class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">
+<section id="about" style="padding-top:3rem" class="max-w-6xl mx-auto px-5 pb-24 grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">
   <h2 class="rv rv-l serif h-lg">Hi, I’m <span class="blk" style="background:var(--coral);color:#fff">Bleona.</span></h2>
   <div class="rv max-w-2xl" style="--d:.15s"><p class="serif text-2xl md:text-[1.7rem] leading-snug">I studied Business Informatics and started out at Deloitte, building email campaigns in Salesforce Marketing Cloud. Since then I’ve earned certifications in web development and trained in building AI agents. But what really drives me is a passion for growing websites until they sell more, with real results you can see. I look at what makes your customers buy and what brings them back. And I have an eye for design: I notice what makes a store look modern and trustworthy, and what makes visitors leave.</p>
     <p class="mt-6 text-lg opacity-85 leading-relaxed">You can always reach me on WhatsApp, and you’ll always know what I’m doing and why.</p>

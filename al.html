@@ -180,6 +180,10 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 .pk2b{border:2px solid var(--forest);color:var(--forest);background:#fff;display:inline-flex;align-items:center;gap:.4rem}
 .pk2b span{display:inline-grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--coral);color:#fff;font-size:.8rem;transition:transform .2s}.pk2b:hover span{transform:translateX(3px)}
 @media (max-width:380px){.pk2{grid-template-columns:1fr}}
+.pk .pr small.fr{display:block;margin:0 0 .25rem;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.os-note{margin-top:.7rem;font-size:.82rem;opacity:.75}
+.tick li .em{display:inline-block;background:var(--coral);color:#fff;font-weight:700;border-radius:10px;padding:.35rem .7rem;line-height:1.4;box-shadow:0 8px 18px -10px rgba(215,38,61,.8)}
+.tick li:has(.em):before{margin-top:.35rem}
 .eye{border:2px solid var(--forest);border-radius:26px;padding:1.4rem 1.7rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
 .eye-n{color:var(--leaf);font-size:1.3rem;transform:rotate(-2deg);display:inline-block}
 .eye-h{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15}
@@ -213,7 +217,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
 <main id="top">
 <section id="intro" class="intro">
   <div class="absolute right-5" style="top:5.5rem"><div class="lang"><a href="al.html" hreflang="sq" style="background:var(--forest);color:#fff" aria-label="Shqip">AL</a><a href="index.html" hreflang="en" aria-label="English">EN</a></div></div>
-  <div class="xwrap"><a href="#services" class="xbtn">Ridizajn i plotë · 300 € <span class="ar" aria-hidden="true">→</span></a></div>
+  <div class="xwrap"><a href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20m%C3%AB%20intereson%20paketa%20Ridizajn%20%28nga%20350%20%E2%82%AC%29.%20Linku%20i%20dyqanit%20tim%3A%20" target="_blank" rel="noopener" class="xbtn">Eksploro paketën 350 € <span class="ar" aria-hidden="true">→</span></a></div>
   <div class="relative ii">
     <p class="wm">Bleona</p>
     <p class="wm2">Digital Studio</p>
@@ -231,9 +235,8 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
       </h1>
       <p class="mt-9 text-lg max-w-md leading-relaxed opacity-85">Ju merreni me biznesin. Unë e bëj dyqanin tuaj online modern dhe që shet më shumë: më shumë njerëz ju gjejnë në Google, më shumë vizitorë e mbarojnë porosinë dhe më shumë klientë blejnë sërish.</p>
       <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
-        <a class="btn text-white" style="background:var(--forest)" href="#services">Shihni paketat ↓</a>
-        <a class="btn border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20dua%20nj%C3%AB%20auditim%20falas.%20Linku%20i%20dyqanit%20tim%3A%20">Auditim falas</a>
-        <a href="#case-study" class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]">Shikoni rezultatet ↓</a>
+        <a class="btn text-white" style="background:var(--green)" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20dua%20nj%C3%AB%20auditim%20falas.%20Linku%20i%20dyqanit%20tim%3A%20">Auditim falas në WhatsApp</a>
+        <a class="btn border-2 hover:text-white" style="border-color:var(--forest)" onmouseover="this.style.background='var(--forest)'" onmouseout="this.style.background=''" href="#services">Shihni paketat ↓</a>
         <p class="hand basis-full text-2xl" style="color:var(--leaf);transform:rotate(-1.5deg)">Më dërgoni linkun e dyqanit: ju tregoj falas 3 gjëra që po ju kushtojnë shitje, brenda 24 orësh</p>
       </div>
     </div>
@@ -267,12 +270,12 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
   <p class="rv mt-4 text-lg max-w-2xl opacity-80" style="--d:.15s">Disa gjëra që ndërtova për Babylicious, një dyqan shqiptar për bebe dhe fëmijë që e rris që nga prilli 2026.</p>
 
   <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-    <article class="rv work" style="--d:.05s"><img src="images/babylicious-paketim-dhurate.jpg" alt="Paketim dhurate për Krishtlindje me letër nga Babagjyshi" loading="lazy"><div><p class="wk">01 · Paketim dhurate</p><h3>Një letër nga Babagjyshi</h3><p>Paketim dhurate për Krishtlindje te checkout-i, me emrin e fëmijës. Një shtesë e vogël që rrit çdo porosi.</p></div></article>
-    <article class="rv work" style="--d:.15s"><img src="images/babylicious-filtrat.jpg" alt="Filtra të rinj sipas moshës, çmimit dhe markës" loading="lazy"><div><p class="wk">02 · Filtra të rinj</p><h3>Gjeje për pak sekonda</h3><p>Filtra sipas moshës, çmimit dhe markës, që prindërit ta gjejnë shpejt produktin e duhur.</p></div></article>
-    <article class="rv work" style="--d:.25s"><img src="images/babylicious-checkout-pas.jpg" alt="Checkout i ri në shqip me hapa të qartë" loading="lazy"><div><p class="wk">03 · Checkout i ri</p><h3>Më pak shporta të braktisura</h3><p>Në shqip, me hapa të qartë dhe i bërë për telefonin. Më shumë njerëz e mbarojnë porosinë.</p></div></article>
-    <article class="rv work" style="--d:.05s"><img src="images/babylicious-pike-besnikerie.jpg" alt="Pikë besnikërie me çdo porosi" loading="lazy"><div><p class="wk">04 · Pikë besnikërie</p><h3>Klientë që kthehen</h3><p>Pikë me çdo porosi, që përdoren te tjetra. Një porosi bëhet dy, pastaj tre.</p></div></article>
-    <article class="rv work" style="--d:.15s"><img src="images/babylicious-blog.jpg" alt="Artikuj blogu të shkruar për t’u gjetur në Google" loading="lazy"><div><p class="wk">05 · Artikuj në blog</p><h3>Vizitorë nga Google</h3><p>Artikuj që u përgjigjen asaj që kërkojnë prindërit dhe i çojnë te produktet. Vizitorë falas, çdo muaj.</p></div></article>
-    <article class="rv work" style="--d:.25s"><img src="images/babylicious-email-marketing.jpg" alt="Popup regjistrimi dhe email fushate për Black Friday" loading="lazy"><div><p class="wk">06 · Email marketing</p><h3>Email-e që shesin</h3><p>Një popup regjistrimi dhe fushata me markën. Kjo solli rezultatet e Black Friday më sipër.</p></div></article>
+    <article class="rv work" style="--d:.05s"><img src="images/babylicious-email-marketing.jpg" alt="Popup regjistrimi dhe email fushate për Black Friday" loading="lazy"><div><p class="wk">01 · Email marketing</p><h3>Email-e që shesin</h3><p>Një popup regjistrimi dhe fushata me markën. Kjo solli rezultatet e Black Friday më sipër.</p></div></article>
+    <article class="rv work" style="--d:.15s"><img src="images/babylicious-blog.jpg" alt="Artikuj blogu të shkruar për t’u gjetur në Google" loading="lazy"><div><p class="wk">02 · Artikuj në blog</p><h3>Vizitorë nga Google</h3><p>Artikuj që u përgjigjen asaj që kërkojnë prindërit dhe i çojnë te produktet. Vizitorë falas, çdo muaj.</p></div></article>
+    <article class="rv work" style="--d:.25s"><img src="images/babylicious-pike-besnikerie.jpg" alt="Pikë besnikërie me çdo porosi" loading="lazy"><div><p class="wk">03 · Pikë besnikërie</p><h3>Klientë që kthehen</h3><p>Pikë me çdo porosi, që përdoren te tjetra. Një porosi bëhet dy, pastaj tre.</p></div></article>
+    <article class="rv work" style="--d:.05s"><img src="images/babylicious-checkout-pas.jpg" alt="Checkout i ri në shqip me hapa të qartë" loading="lazy"><div><p class="wk">04 · Checkout i ri</p><h3>Më pak shporta të braktisura</h3><p>Në shqip, me hapa të qartë dhe i bërë për telefonin. Më shumë njerëz e mbarojnë porosinë.</p></div></article>
+    <article class="rv work" style="--d:.15s"><img src="images/babylicious-filtrat.jpg" alt="Filtra të rinj sipas moshës, çmimit dhe markës" loading="lazy"><div><p class="wk">05 · Filtra të rinj</p><h3>Gjeje për pak sekonda</h3><p>Filtra sipas moshës, çmimit dhe markës, që prindërit ta gjejnë shpejt produktin e duhur.</p></div></article>
+    <article class="rv work" style="--d:.25s"><img src="images/babylicious-paketim-dhurate.jpg" alt="Paketim dhurate për Krishtlindje me letër nga Babagjyshi" loading="lazy"><div><p class="wk">06 · Paketim dhurate</p><h3>Një letër nga Babagjyshi</h3><p>Paketim dhurate për Krishtlindje te checkout-i, me emrin e fëmijës. Një shtesë e vogël që rrit çdo porosi.</p></div></article>
   </div>
 
   <div class="rv mt-8 flex flex-wrap items-center justify-between gap-3 text-sm opacity-80">
@@ -282,9 +285,11 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
   </div>
 </section>
 
+
+<!-- TESTIMONIAL: when Fabiola sends her words, paste them here. -->
 <section aria-label="Design" class="max-w-6xl mx-auto px-5 pt-8"><div class="rv eye"><div><p class="hand eye-n">arma ime e fshehtë</p><h3 class="serif eye-h">Njerëzit blejnë fillimisht <span class="blk text-white" style="background:var(--coral)">me sy.</span></h3><p class="eye-p">Kam sy për detajet që e bëjnë një dyqan të duket premium, dhe di ta rindërtoj atë që duket e vjetruar ose konfuze.</p></div><a href="https://bleonadigital.com/concept" target="_blank" rel="noopener" class="eye-a">Shihni një shembull ridizajni <span>↗</span></a></div></section>
 
-<section id="services" class="py-24">
+<section id="services" class="py-24" style="padding-bottom:2.5rem">
   <div class="max-w-6xl mx-auto px-5">
     <h2 class="rv serif h-lg">Gjeni paketën që <span class="wavy">ju përshtatet.</span></h2>
     <p class="rv mt-5 text-lg max-w-2xl opacity-80" style="--d:.15s">Shihni paketat dhe zgjidhni atë që i përshtatet dyqanit tuaj. Një herë ose çdo muaj, pa kontrata të gjata.</p>
@@ -292,8 +297,8 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     <div class="mt-12 grid md:grid-cols-3 gap-8 items-stretch">
       <div class="rv pk " style="border:2px solid var(--forest);--d:0.05s">
         <p class="text-sm font-bold uppercase tracking-widest" style="color:var(--leaf)">Një herë · Ridizajn i plotë</p>
-        <h3 class="serif text-3xl mt-2">Explore</h3>
-        <p class="pr">300 €<small>një herë</small></p>
+        <h3 class="serif text-3xl mt-2">Ridizajn</h3>
+        <p class="pr"><small class="fr">Duke filluar nga</small>350 €<small>një herë</small></p>
         <p class="who">Website-i juaj i vjetruar, i rindërtuar. E ridizajnoj dyqanin tuaj nga fillimi në fund dhe ju jap një website modern, up-to-date, që klientët e besojnë që në shikim të parë.</p>
         <ul class="tick">
           <li>Ridizajn i plotë: pamje e re, e bërë për telefonin</li>
@@ -302,15 +307,16 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
           <li>Bazat e Google: tituj, përshkrime, foto</li>
           <li>3–4 artikuj të rinj në blog, të shkruar për Google</li>
         </ul>
-        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20m%C3%AB%20intereson%20paketa%20Explore%20%28300%20%E2%82%AC%29.%20Linku%20i%20dyqanit%20tim%3A%20">Mësoni më shumë</a><a class="btn pk2b" href="babylicious-para-pas.html">Shihni shembullin <span>→</span></a></div>
+        <div class="pk2 mt-8"><a class="btn" style="background:var(--forest);color:#fff" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20m%C3%AB%20intereson%20paketa%20Ridizajn%20%28nga%20350%20%E2%82%AC%29.%20Linku%20i%20dyqanit%20tim%3A%20">Mësoni më shumë</a><a class="btn pk2b" href="babylicious-para-pas.html">Shihni shembullin <span>→</span></a></div>
       </div>
       <div class="rv pk dark" style="background:var(--forest);color:var(--peach-l);--d:0.15s">
-        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Rritja më e madhe</span><p class="text-sm font-bold uppercase tracking-widest" style="color:var(--peach)">Mujore · Kujdes + Google</p>
+        <span class="absolute -top-4 right-7 text-sm font-bold rounded-full px-4 py-1.5" style="background:var(--coral);color:#fff;transform:rotate(4deg)">Rritja më e madhe</span><p class="text-sm font-bold uppercase tracking-widest" style="color:var(--peach)">Mujore · Kujdes + Google + Email</p>
         <h3 class="serif text-3xl mt-2 text-white">Rritje</h3>
         <p class="pr text-white">450 €<small>/ muaj</small></p>
-        <p class="who">Gjithçka nga Mirëmbajtja, plus më shumë vizitorë nga Google çdo muaj.</p>
+        <p class="who">Gjithçka nga Mirëmbajtja, plus më shumë vizitorë nga Google dhe fushata email që i kthejnë klientët.</p>
         <ul class="tick">
           <li>Gjithçka nga Mirëmbajtja</li>
+          <li><span class="em">✉ Email marketing çdo muaj: oferta, festa, Black Friday</span></li>
           <li>Artikuj të rinj SEO në blog çdo muaj</li>
           <li>Faqet e produkteve të përmirësuara për Google</li>
           <li>Linket dhe gjendja e faqes kontrollohen çdo muaj</li>
@@ -354,7 +360,7 @@ body.has-cur,body.has-cur a,body.has-cur button{cursor:none}
     <p class="mt-16 text-center text-lg">Nuk e dini nga t’ia nisni? <a class="font-bold underline underline-offset-4 decoration-2 hover:text-[var(--coral)]" target="_blank" rel="noopener" href="https://wa.me/355685491587?text=P%C3%ABrsh%C3%ABndetje%20Bleona%2C%20dua%20nj%C3%AB%20auditim%20falas.%20Linku%20i%20dyqanit%20tim%3A%20">Merrni një auditim falas →</a></p>
   </div>
 </section>
-<section id="about" class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">
+<section id="about" style="padding-top:3rem" class="max-w-6xl mx-auto px-5 pb-24 grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">
   <h2 class="rv rv-l serif h-lg">Përshëndetje, jam <span class="blk" style="background:var(--coral);color:#fff">Bleona.</span></h2>
   <div class="rv max-w-2xl" style="--d:.15s"><p class="serif text-2xl md:text-[1.7rem] leading-snug">Kam studiuar Informatikë Ekonomike dhe nisa te Deloitte, duke ndërtuar fushata email në Salesforce Marketing Cloud. Që atëherë kam marrë certifikime për web dhe jam trajnuar për ndërtimin e agjentëve AI. Por ajo që më shtyn vërtet është pasioni për t’i rritur website-et derisa të shesin më shumë, me rezultate reale që shihen. Shikoj çfarë i bën klientët të blejnë dhe çfarë i kthen përsëri. Dhe kam sy për dizajnin: e kuptoj çfarë e bën një dyqan të duket modern dhe i besueshëm, dhe çfarë i largon vizitorët.</p>
     <p class="mt-6 text-lg opacity-85 leading-relaxed">Më gjeni gjithmonë në WhatsApp, dhe gjithmonë do të dini çfarë po bëj dhe pse.</p>
